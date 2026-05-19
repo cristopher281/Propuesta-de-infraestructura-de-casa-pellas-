@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Propuesta de Infraestructura Tecnológica - Casa Pellas</title>
+<style>
+  @page { size: A4; margin: 2.5cm 2cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 1.6; color: #000; }
+  .portada { text-align: center; page-break-after: always; padding-top: 6cm; }
+  .portada h1 { font-size: 22pt; font-weight: bold; margin-bottom: 1.5cm; text-transform: uppercase; }
+  .portada h2 { font-size: 16pt; font-weight: bold; margin-bottom: 3cm; }
+  .portada .datos { font-size: 12pt; line-height: 2; margin-top: 4cm; }
+  .indice { page-break-after: always; }
+  .indice h2 { font-size: 16pt; text-align: center; margin-bottom: 1cm; text-transform: uppercase; }
+  .indice ul { list-style: none; padding-left: 0; }
+  .indice li { margin-bottom: 0.4cm; font-size: 12pt; }
+  .indice .sub { padding-left: 1.5cm; font-size: 11pt; }
+  h2 { font-size: 14pt; font-weight: bold; margin-top: 1cm; margin-bottom: 0.5cm; text-transform: uppercase; page-break-before: always; }
+  h3 { font-size: 12pt; font-weight: bold; margin-top: 0.8cm; margin-bottom: 0.4cm; text-transform: uppercase; }
+  h4 { font-size: 12pt; font-weight: bold; margin-top: 0.6cm; margin-bottom: 0.3cm; font-style: italic; }
+  p { text-align: justify; margin-bottom: 0.5cm; }
+  table { width: 100%; border-collapse: collapse; margin: 0.6cm 0; font-size: 11pt; }
+  th, td { border: 1px solid #333; padding: 6px; text-align: left; }
+  th { background: #f0f0f0; font-weight: bold; }
+  .resumen { background: #fafafa; }
+  .page-break { page-break-before: always; }
+  .firma { margin-top: 2cm; }
+  .firma-line { border-top: 1px solid #000; width: 6cm; margin-top: 1.5cm; }
+  .anexo-box { border: 1px solid #333; padding: 0.5cm; margin: 0.5cm 0; background: #fafafa; }
+</style>
+</head>
+<body>
+
+<!-- PORTADA -->
+<div class="portada">
+  <h1>Propuesta de Infraestructura Tecnológica de Sistemas</h1>
+  <h2>Empresa: Casa Pellas S.A.</h2>
+  <div style="font-size:14pt; margin-bottom:2cm;">Modernización, Conectividad y Seguridad Empresarial</div>
+  <div class="datos">
+    <strong>Versión:</strong> 1.0<br>
+    <strong>Fecha:</strong> Mayo 2026<br>
+    <strong>Elaborado por:</strong> Departamento de Tecnología / Consultoría Interna<br>
+    <strong>Destinatario:</strong> Dirección General — Casa Pellas S.A.<br>
+    <strong>Clasificación:</strong> Uso Interno — Confidencial<br>
+    <strong>Extensión:</strong> 25 — 30 Páginas
+  </div>
+</div>
+
+<!-- ÍNDICE -->
+<div class="indice">
+  <h2>Índice General</h2>
+  <ul>
+    <li>1. Glosario de Términos Tecnológicos</li>
+    <li>2. Introducción y Contexto Empresarial</li>
+    <li>3. Objetivos del Proyecto
+      <div class="sub">3.1 Objetivo General</div>
+      <div class="sub">3.2 Objetivos Específicos</div>
+    </li>
+    <li>4. Alcance y Delimitación del Proyecto</li>
+    <li>5. Análisis de la Situación Actual
+      <div class="sub">5.1 Diagnóstico de Infraestructura Existente</div>
+      <div class="sub">5.2 Impacto de las Deficiencias Actuales</div>
+      <div class="sub">5.3 Entrevistas y Levantamiento de Información</div>
+    </li>
+    <li>6. Propuesta de Nueva Arquitectura de Máquinas
+      <div class="sub">6.1 Filosofía de Diseño y Estándares</div>
+      <div class="sub">6.2 Arquitectura por Niveles Jerárquicos</div>
+      <div class="sub">6.3 Diagrama Lógico de Red Propuesta</div>
+    </li>
+    <li>7. Componentes de Hardware
+      <div class="sub">7.1 Servidores y Data Center</div>
+      <div class="sub">7.2 Laptops y Estaciones de Trabajo</div>
+      <div class="sub">7.3 Tablets Corporativas</div>
+      <div class="sub">7.4 Celulares y Movilidad</div>
+      <div class="sub">7.5 Impresoras, Escáneres y Gestión Documental</div>
+    </li>
+    <li>8. Infraestructura de Red y Conectividad
+      <div class="sub">8.1 Internet por Cable — ISP Dedicado</div>
+      <div class="sub">8.2 Red WiFi Empresarial</div>
+      <div class="sub">8.3 Plan Celular Corporativo y 5G</div>
+    </li>
+    <li>9. Detalles Técnicos de Componentes de Red</li>
+    <li>10. Características y Beneficios de los Equipos Propuestos</li>
+    <li>11. Plan de Mantenimiento Preventivo y Correctivo
+      <div class="sub">11.1 Calendario de Mantenimiento Preventivo</div>
+      <div class="sub">11.2 Acuerdo de Nivel de Servicio (SLA)</div>
+    </li>
+    <li>12. Recomendaciones Técnicas y Estratégicas
+      <div class="sub">12.1 Fase 1 — Inmediata (Meses 1-3)</div>
+      <div class="sub">12.2 Fase 2 — Mediano Plazo (Meses 4-6)</div>
+      <div class="sub">12.3 Fase 3 — Estratégica (Meses 7-12)</div>
+    </li>
+    <li>13. Plan de Implementación y Cronograma Detallado</li>
+    <li>14. Análisis de Riesgos, Mitigación y Contingencias</li>
+    <li>15. Presupuesto Detallado (Córdobas y Dólares)
+      <div class="sub">15.1 Hardware — Servidores y Data Center</div>
+      <div class="sub">15.2 Hardware — Equipos de Usuario Final</div>
+      <div class="sub">15.3 Dispositivos Móviles</div>
+      <div class="sub">15.4 Impresoras y Periféricos</div>
+      <div class="sub">15.5 Red y Conectividad</div>
+      <div class="sub">15.6 Internet y Telecomunicaciones (Anual)</div>
+      <div class="sub">15.7 Software, Licencias y Seguridad (Anual)</div>
+      <div class="sub">15.8 Mantenimiento y Soporte (Anual)</div>
+      <div class="sub">15.9 Resumen Ejecutivo Financiero</div>
+    </li>
+    <li>16. Conclusiones y Propuesta de Aprobación</li>
+    <li>17. Anexos
+      <div class="sub">Anexo A: Topología de Red Detallada</div>
+      <div class="sub">Anexo B: Matriz de Comparación de Equipos</div>
+      <div class="sub">Anexo C: Plan de Capacitación</div>
+      <div class="sub">Anexo D: Políticas de Uso Aceptable</div>
+    </li>
+  </ul>
+</div>
+
+<!-- SECCION 1 -->
+<h2>1. Glosario de Términos Tecnológicos</h2>
+<p>A efectos de estandarizar el lenguaje técnico utilizado en la presente propuesta, se definen a continuación los términos más relevantes que serán empleados a lo largo del documento. Esta sección tiene como finalidad facilitar la comprensión por parte de los directivos y usuarios no técnicos de Casa Pellas, al tiempo que establece precisiones conceptuales para el equipo de implementación.</p>
+
+<p><strong>CPU (Central Processing Unit):</strong> Unidad central de procesamiento, componente principal de una computadora o servidor encargado de interpretar, calcular y ejecutar las instrucciones de los programas. En contexto de servidores, el término CPU también se utiliza para referirse al equipo físico completo (chasis, motherboard, procesadores, memoria y almacenamiento) que funge como unidad de cómputo centralizada.</p>
+
+<p><strong>LAN (Local Area Network):</strong> Red de área local que interconecta dispositivos informáticos dentro de un edificio, sucursal o campus. Su alcance geográfico es limitado, típicamente menor a 2 kilómetros, y permite el intercambio de datos y recursos (archivos, impresoras, aplicaciones) entre usuarios de una misma ubicación física.</p>
+
+<p><strong>WAN (Wide Area Network):</strong> Red de área amplia que conecta múltiples LANs distribuidas geográficamente. En el caso de Casa Pellas, la WAN corporativa interconectará la sede central de Managua con oficinas regionales, estaciones de servicio, agencias de vehículos y centros de distribución ubicados en distintos departamentos de Nicaragua.</p>
+
+<p><strong>SSID (Service Set Identifier):</strong> Identificador de conjunto de servicios; es el nombre visible que recibe una red inalámbrica (WiFi) y que los usuarios seleccionan para conectarse. En entornos empresariales se despliegan múltiples SSIDs para segmentar el acceso según perfiles de usuario (corporativo, invitado, IoT).</p>
+
+<p><strong>VLAN (Virtual Local Area Network):</strong> Tecnología de segmentación lógica que permite dividir una red física en múltiples redes virtuales independientes. Cada VLAN funciona como una red aislada, mejorando la seguridad, el rendimiento y la administración del tráfico. Por ejemplo, en Casa Pellas se propondrán VLANs separadas para finanzas, operaciones, invitados y dispositivos IoT.</p>
+
+<p><strong>UPS (Uninterruptible Power Supply):</strong> Sistema de alimentación ininterrumpida que proporciona energía eléctrica de respaldo ante fallos en la red pública. Los UPS no solo evitan apagones bruscos, sino que regulan voltajes, suprimen picos y permiten el apagado ordenado de servidores y equipos críticos.</p>
+
+<p><strong>PoE (Power over Ethernet):</strong> Tecnología que permite transmitir energía eléctrica y datos simultáneamente a través de cables Ethernet estándar (categoría 5e o superior). Es ampliamente utilizada para alimentar access points WiFi, cámaras IP, teléfonos VoIP y algunos modelos de impresoras de red, eliminando la necesidad de tomas de corriente adyacentes.</p>
+
+<p><strong>Firewall:</strong> Sistema de seguridad de red, ya sea hardware o software, que controla el tráfico entrante y saliente basándose en reglas predefinidas. Los firewalls de próxima generación (NGFW) incorporan funciones adicionales como inspección profunda de paquetes (DPI), prevención de intrusiones (IPS), filtrado de aplicaciones y sandboxing de archivos sospechosos.</p>
+
+<p><strong>MDM (Mobile Device Management):</strong> Gestión centralizada de dispositivos móviles. Permite a los administradores de TI configurar de forma remota smartphones y tablets, instalar aplicaciones corporativas, aplicar políticas de seguridad, rastrear ubicaciones y borrar datos en caso de pérdida o robo. Herramientas como Microsoft Intune, VMware Workspace ONE o Samsung Knox son ejemplos de plataformas MDM.</p>
+
+<p><strong>SLA (Service Level Agreement):</strong> Acuerdo de nivel de servicio. Es un contrato formal entre Casa Pellas y sus proveedores de tecnología (ISP, soporte técnico, mantenimiento) que define métricas mínimas aceptables de disponibilidad, tiempo de respuesta, tiempo de reparación y penalizaciones por incumplimiento.</p>
+
+<p><strong>SSD (Solid State Drive):</strong> Unidad de estado sólido, dispositivo de almacenamiento que utiliza memoria flash NAND para guardar datos. A diferencia de los discos duros mecánicos (HDD), los SSD no poseen partes móviles, ofreciendo velocidades de lectura/escritura superiores, menor consumo energético, silencio de operación y mayor resistencia a golpes.</p>
+
+<p><strong>SD-WAN (Software-Defined Wide Area Network):</strong> Tecnología de red de área amplia definida por software que simplifica la gestión y operación de una WAN mediante la separación del plano de control del plano de datos. Permite balancear tráfico entre múltiples enlaces (fibra, 4G, 5G) de forma inteligente y automatizada, mejorando la disponibilidad y reduciendo costos de conectividad.</p>
+
+<p><strong>VPN (Virtual Private Network):</strong> Red privada virtual que establece un túnel cifrado sobre una red pública (como Internet), permitiendo que usuarios remotos o sucursales accedan de forma segura a los recursos de la red corporativa como si estuvieran físicamente conectados a la LAN central.</p>
+
+<!-- SECCION 2 -->
+<h2>2. Introducción y Contexto Empresarial</h2>
+<p>Casa Pellas S.A. constituye una de las empresas más emblemáticas y diversificadas de la República de Nicaragua. Con una trayectoria que abarca décadas de operación comercial e industrial, la compañía ha logrado consolidar presencia a nivel nacional a través de múltiples unidades de negocio: distribución y comercialización de combustibles y lubricantes, venta de vehículos nuevos y usados, repuestos automotrices, servicios financieros, comercio minorista (puntos express), centros de distribución logística y talleres de servicio técnico autorizado. Esta diversificación, si bien representa una fortaleza competitiva indiscutible, también impone retos operativos y tecnológicos significativos que deben abordarse de manera integral.</p>
+
+<p>En el contexto actual de la economía nicaragüense y del entorno centroamericano, la digitalización de los procesos empresariales ha dejado de ser una opción estratégica para convertirse en una necesidad de supervivencia competitiva. Los clientes esperan tiempos de respuesta inmediatos, los proveedores exigen integración electrónica de pedidos y facturas, y los colaboradores requieren herramientas que les permitan desempeñar sus funciones desde cualquier ubicación geográfica. La infraestructura tecnológica de una empresa como Casa Pellas no puede permanecer estática; debe evolucionar al mismo ritmo que el negocio.</p>
+
+<p>La presente propuesta de infraestructura tecnológica de sistemas ha sido elaborada con el propósito específico de establecer un plan integral, realista y ejecutable para la modernización, renovación y optimización de toda la arquitectura de máquinas, equipos de cómputo, dispositivos móviles, red de comunicaciones, sistemas periféricos y políticas de seguridad informática de Casa Pellas. Este documento no se limita a listar equipos y precios; por el contrario, analiza en profundidad la situación actual, identifica áreas de oportunidad cuantificadas, propone una arquitectura tecnológica robusta y escalable, detalla las especificaciones técnicas de cada componente, presenta un presupuesto detallado en monedas locales (Córdobas nicaragüenses) y en dólares estadounidenses, y ofrece recomendaciones estratégicas segmentadas por fases temporales para garantizar el éxito de la implementación.</p>
+
+<p>Es importante enfatizar que la inversión propuesta en infraestructura tecnológica no debe concebirse meramente como un gasto operativo adicional o un desembolso de capital más. Por el contrario, constituye un activo estratégico intangible que impacta directa e indirectamente en múltiples dimensiones del negocio: la productividad y satisfacción de los colaboradores, la experiencia de compra y fidelización del cliente, la seguridad y confidencialidad de la información corporativa y financiera, la capacidad de respuesta operativa ante contingencias (continuidad del negocio), y la habilitación de capacidades futuras como inteligencia artificial aplicada a inventarios, análisis predictivo de big data, comercio electrónico B2B y B2C, y automatización robótica de procesos (RPA).</p>
+
+<p>El documento está estructurado en diecisiete secciones principales, más anexos técnicos, siguiendo una secuencia lógica que va desde el diagnóstico hasta la ejecución y el seguimiento. Se ha cuidado especialmente que el lenguaje sea accesible para la alta dirección, sin sacrificar el rigor técnico requerido por el equipo de implementación. Las cifras de presupuesto han sido estimadas con base en cotizaciones de mercado actualizadas a mayo de 2026, utilizando un tipo de cambio de referencia de 36.50 córdobas por dólar estadounidense, sujeto a ajustes según la cotización bancaria vigente al momento de la orden de compra.</p>
+
+<p>Finalmente, se invita a la Dirección General y al Comité Estratégico de Casa Pellas a considerar esta propuesta no como un proyecto de TI aislado, sino como una iniciativa transversal que habilita la transformación digital de toda la organización. La tecnología, correctamente implementada, deja de ser un centro de costos para convertirse en el motor invisible que impulsa cada venta, cada entrega, cada decisión gerencial y cada interacción con el cliente.</p>
+
+<!-- SECCION 3 -->
+<h2>3. Objetivos del Proyecto</h2>
+<h3>3.1 Objetivo General</h3>
+<p>Diseñar, proponer e implementar una infraestructura tecnológica moderna, segura, estandarizada y escalable para Casa Pellas S.A., que soporte de manera eficiente las operaciones comerciales, administrativas, logísticas y de servicio al cliente actuales, al mismo tiempo que genere la capacidad organizacional para absorber el crecimiento futuro, la adopción de nuevas tecnologías y la movilidad geográfica de los colaboradores, garantizando la máxima disponibilidad de sistemas, la integridad de la información y la continuidad operativa en todas las ubicaciones del país.</p>
+
+<h3>3.2 Objetivos Específicos</h3>
+<p><strong>1. Renovación Integral de Hardware:</strong> Reemplazar el 85% de los equipos de cómputo de usuario final (laptops, desktops, mini PCs) y el 100% de los servidores centrales y periféricos críticos con tecnología de última generación, que cumpla con estándares empresariales de rendimiento, eficiencia energética, seguridad integrada y compatibilidad con sistemas operativos modernos (Windows 11 Pro, sistemas virtualizados). Esta renovación debe eliminar equipos con más de cinco años de antigüedad y arquitecturas obsoletas que generan cuellos de botella operativos.</p>
+
+<p><strong>2. Conectividad Integral y Sin Fronteras:</strong> Establecer una red corporativa unificada, administrada centralmente, que combine enlaces de internet por fibra óptica de alta velocidad y alta disponibilidad, redes inalámbricas WiFi empresariales de cobertura total y calidad de servicio (QoS), y planes celulares corporativos 4G/5G para fuerza de ventas, técnicos de campo y gerentes de territorio. La conectividad debe ser redundante: ninguna sucursal puede depender de un único proveedor o medio de transmisión.</p>
+
+<p><strong>3. Movilidad Corporativa Segura:</strong> Dotar a los colaboradores que lo requieran por sus funciones (fuerza de ventas, supervisores, gerentes regionales, técnicos de campo) de tablets y smartphones corporativos, configurados bajo políticas de seguridad estrictas, que permitan el acceso remoto seguro a sistemas de negocio (ERP, CRM, inventarios, facturación) desde cualquier ubicación geográfica del territorio nacional, sin comprometer la confidencialidad de los datos.</p>
+
+<p><strong>4. Automatización y Seguridad Documental:</strong> Implementar una flota estandarizada de impresoras multifunción inteligentes (impresión, copia, escaneo, fax digital) que reduzcan los costos totales de impresión (TCO) mediante tecnologías de impresión segura (Pull Printing), que mejoren la gestión documental mediante escaneo directo a repositorios digitales (SharePoint, NAS, correo electrónico), y que integren flujos de aprobación digital minimizando la dependencia del papel físico.</p>
+
+<p><strong>5. Fortalecimiento de la Ciberseguridad:</strong> Implementar una estrategia de seguridad informática multicapa (defensa en profundidad) que incluya firewalls de próxima generación (NGFW) con prevención de intrusiones (IPS/IDS), sistemas antivirus y endpoint detection and response (EDR) de gestión centralizada, cifrado de disco completo (FDE) en todos los endpoints, segmentación de red mediante VLANs, y gestión centralizada de dispositivos móviles (MDM) con contenedores de trabajo aislados.</p>
+
+<p><strong>6. Continuidad Operativa y Resiliencia:</strong> Establecer un plan formal de mantenimiento preventivo y correctivo, con acuerdos de nivel de servicio (SLA) contractuales con proveedores, que garanticen tiempos de respuesta y resolución acordados. Adicionalmente, instalar sistemas de respaldo energético (UPS) en todas las ubicaciones críticas, con autonomía suficiente para el apagado ordenado de sistemas o la continuidad transitoria de operaciones, complementados con generadores eléctricos en la sede central.</p>
+
+<p><strong>7. Estandarización y Simplificación Administrativa:</strong> Homologar la arquitectura tecnológica, las marcas, los modelos y las configuraciones en todas las sucursales, agencias y puntos de venta de Casa Pellas. La estandarización reduce drásticamente la complejidad de administración, los costos de soporte técnico, los tiempos de reparación (spare parts intercambiables) y facilita el despliegue rápido de nuevas aplicaciones, actualizaciones de seguridad y políticas corporativas.</p>
+
+<!-- SECCION 4 -->
+<h2>4. Alcance y Delimitación del Proyecto</h2>
+<p>El alcance geográfico y funcional de esta propuesta abarca todas las unidades operativas y administrativas de Casa Pellas S.A. que requieren infraestructura tecnológica para el desempeño de sus funciones. A continuación se detallan las ubicaciones y procesos incluidos, así como las exclusiones deliberadas que serán tratadas en proyectos complementarios futuros.</p>
+
+<h3>4.1 Ubicaciones y Unidades Incluidas</h3>
+<p><strong>Sede Central (Managua):</strong> Oficinas administrativas, dirección general, departamentos de finanzas, recursos humanos, mercadeo, compras, legal y tecnología. Incluye la sala de servidores (data center), sala de juntas, área de recepción, archivo documental y estaciones de trabajo abiertas.</p>
+
+<p><strong>Estaciones de Servicio Casa Pellas:</strong> Todas las estaciones de servicio de combustibles y lubricantes operadas directamente por Casa Pellas a nivel nacional, incluyendo las ubicadas en Managua, León, Chinandega, Masaya, Granada, Rivas, Matagalpa, Estelí, Juigalpa y otras ciudades intermedias. Cada estación incluye área de despacho (islas), tienda de conveniencia (punto express), oficina administrativa local y bodega de insumos.</p>
+
+<p><strong>Centros de Distribución y Bodegas Logísticas:</strong> Instalaciones dedicadas al almacenamiento, picking, packing y distribución de lubricantes, repuestos, productos de tienda y mercancía general. Estas ubicaciones requieren conectividad robusta para el uso de handhelds de inventario, impresoras de etiquetas y sistemas WMS (Warehouse Management System).</p>
+
+<p><strong>Agencias de Vehículos y Talleres Autorizados:</strong> Concesionarios de marcas automotrices asociadas a Casa Pellas, incluyendo showroom de exhibición, área de negocios, taller de servicio mecánico, área de repuestos (parts department) y departamento de garantías. La conectividad en talleres debe soportar diagnóstico computarizado de vehículos, consulta de manuales técnicos digitales y gestión de órdenes de trabajo.</p>
+
+<p><strong>Oficinas Regionales:</strong> Sucursales administrativas ubicadas en departamentos clave del país (León, Chinandega, Masaya, Granada, Matagalpa, Estelí), que concentran operaciones de ventas regionales, cobranza, atención a distribuidores y supervisión de estaciones de servicio bajo su jurisdicción geográfica.</p>
+
+<p><strong>Puntos Express y Comercios Afiliados:</strong> Pequeños puntos de venta minorista (tiendas de conveniencia) ubicados dentro o adyacentes a estaciones de servicio, que requieren sistemas punto de venta (POS), inventarios simplificados y conectividad básica pero segura.</p>
+
+<h3>4.2 Exclusiones y Fases Futuras</h3>
+<p>Quedan deliberadamente fuera del alcance de esta propuesta los siguientes elementos, los cuales serán abordados mediante proyectos independientes con sus propios presupuestos, cronogramas y equipos de trabajo:</p>
+
+<p><strong>Desarrollo de Software a Medida:</strong> La presente propuesta se enfoca exclusivamente en infraestructura física, red y dispositivos. Se asume que Casa Pellas utilizará sistemas de ERP, CRM, contabilidad, nómina y almacén existentes o adquiridos por licencia. El desarrollo de nuevos módulos de software, personalizaciones de código o integraciones API complejas entre sistemas heterogéneos no está incluido.</p>
+
+<p><strong>Migración Completa a Nube Pública:</strong> Se propone una arquitectura híbrida donde los sistemas críticos (ERP, bases de datos financieras, control de inventarios) permanecen en servidores locales virtualizados (on-premise), mientras que servicios colaborativos (correo, calendario, almacenamiento de archivos) pueden operar en la nube (Microsoft 365). Una migración total "cloud-native" de todos los servidores a AWS, Azure o Google Cloud queda como evaluación estratégica para 2027-2028.</p>
+
+<p><strong>Capacitación Extensiva en Software de Usuario Final:</strong> Se incluye una inducción técnica básica sobre el uso de los nuevos equipos, políticas de seguridad y acceso a redes. No se incluyen cursos avanzados de Excel, Power BI, programación o manejo del ERP, los cuales son responsabilidad del área de capacitación organizacional de Casa Pellas.</p>
+
+<p><strong>Videovigilancia y Seguridad Física:</strong> Aunque se recomienda aprovechar la infraestructura de red nueva para cámaras IP en una fase posterior, la adquisición, instalación y configuración de sistemas de CCTV, control de acceso biométrico o alarmas perimetrales no forman parte del presupuesto ni alcance de este documento.</p>
+
+<!-- SECCION 5 -->
+<h2>5. Análisis de la Situación Actual</h2>
+<h3>5.1 Diagnóstico de Infraestructura Existente</h3>
+<p>El siguiente diagnóstico ha sido elaborado con base en inspecciones físicas, entrevistas con el personal de TI, usuarios clave y directivos de Casa Pellas, así como en el análisis de documentación técnica parcial disponible. Se presenta de manera segmentada por dominio tecnológico.</p>
+
+<h4>5.1.1 Equipos de Cómputo de Usuario Final</h4>
+<p>El parque computacional de Casa Pellas presenta signos evidentes de envejecimiento tecnológico y heterogeneidad. Aproximadamente el 40% de las laptops y computadoras de escritorio (desktops) poseen más de cinco años de antigüedad desde su fecha de adquisición original. Este envejecimiento no es meramente cosmético; se traduce en componentes internos cuyo rendimiento ha quedado significativamente por debajo de los requerimientos de software empresarial contemporáneo.</p>
+
+<p>En cuanto a sistemas operativos, se detectó que cerca del 30% de los equipos aún operan con versiones desactualizadas como Windows 8.1 Pro, e incluso se identificaron casos aislados de Windows 7, sistemas que Microsoft dejó de soportar con actualizaciones de seguridad, exponiendo a la empresa a vulnerabilidades críticas no parchables. Los procesadores encontrados en gran parte del parque pertenecen a arquitecturas obsoletas (Intel Core de 6ª y 7ª generación, algunos AMD A-series), los cuales no soportan eficientemente las instrucciones modernas de aceleración de hardware, ni son compatibles con tecnologías de seguridad como TPM 2.0 obligatorio para Windows 11.</p>
+
+<p>La capacidad de memoria RAM es otro cuello de botella recurrente: un porcentaje significativo de equipos cuenta con configuraciones de 4GB a 8GB, cantidades insuficientes para ejecutar simultáneamente un ERP cliente-servidor, suite ofimática moderna (Microsoft 365), navegador con múltiples pestañas, antivirus corporativo y herramientas de comunicación (Teams, Zoom). Esto genera uso excesivo de memoria virtual (swap) en disco, degradando aún más el rendimiento general.</p>
+
+<p>Respecto al almacenamiento, aproximadamente el 60% de los equipos aún utilizan discos duros mecánicos (HDD) de tecnología magnética, con velocidades de rotación de 5400 RPM. Estos dispositivos generan tiempos de arranque del sistema operativo superiores a los 3 minutos, tiempos de apertura de aplicaciones de 15-30 segundos, y una mayor susceptibilidad a fallas por golpes o vibraciones, especialmente crítico en laptops de campo.</p>
+
+<h4>5.1.2 Servidores y Data Center</h4>
+<p>La sala de servidores de la sede central alberga equipos físicos con más de siete años de operación continua. Estos servidores, aunque funcionales, operan cerca de sus límites térmicos y de capacidad, con ventiladores desgastados y fuentes de poder cuyos capacitores electrólicos han degradado su rendimiento. La virtualización, tecnología estándar en la industria para consolidar servidores y optimizar recursos, se encuentra implementada de manera limitada o inexistente en algunas ubicaciones secundarias, lo que implica que cada servicio crítico corre en hardware físico dedicado, duplicando costos de mantenimiento y consumo eléctrico.</p>
+
+<p>Los sistemas de respaldo (backup) identificados dependen de medios físicos obsoletos como cintas magnéticas o discos duros externos USB conectados manualmente. No existe una política de backup automatizado, verificado ni documentado. La integridad de las copias de respaldo nunca se ha probado mediante restauraciones parciales (restore test), lo que significa que, ante un desastre informático (ransomware, falla física, incendio), Casa Pellas no tiene certeza estadística de que pueda recuperar sus datos operativos y financieros.</p>
+
+<p>Las condiciones ambientales de la sala de servidores son preocupantes: ausencia de control climático dedicado (aire acondicionado de precisión), ventilación insuficiente, y carencia total de sistemas de detección y supresión de incendios especiales para centros de datos (gas FM-200 o Novec 1230). Además, se constató la ausencia de redundancia eléctrica (UPS) en aproximadamente el 50% de las ubicaciones secundarias (estaciones de servicio pequeñas y puntos express), lo que implica que un corte de energía de segundos puede corromper bases de datos de punto de venta.</p>
+
+<h4>5.1.3 Red de Comunicaciones y Conectividad</h4>
+<p>La red de Casa Pellas presenta fragmentación tecnológica y heterogeneidad de proveedores. Las velocidades de internet contratadas varían drásticamente entre ubicaciones: mientras la sede central dispone de un enlace de fibra óptica de velocidad media, algunas estaciones de servicio en zonas rurales operan con enlaces de 10 a 20 Mbps compartidos entre operación de gasolinera, tienda de conveniencia y oficina administrativa, resultando en una experiencia de usuario pésima durante horas pico.</p>
+
+<p>En el ámbito de equipamiento de red, se detectó el uso generalizado de routers residenciales (SOHO — Small Office Home Office) en entornos empresariales. Estos dispositivos, diseñados para hogares, carecen de capacidades esenciales como VLAN tagging, Quality of Service (QoS) para priorizar tráfico de voz o ERP, balanceo de cargas entre WANs, y logging de seguridad. Su capacidad de procesamiento de paquetes se satura con 15-20 dispositivos concurrentes, generando caídas intermitentes de conectividad.</p>
+
+<p>La red inalámbrica (WiFi) fue identificada como un punto débil crítico. La mayoría de las ubicaciones operan con una única red inalámbrica protegida por contraseñas simples (WPA2-PSK con claves compartidas entre empleados y visitantes), sin segmentación entre redes corporativas e invitados. Esto permite que cualquier dispositivo personal conectado al WiFi tenga potencial acceso a recursos internos si no hay firewalling adicional. La cobertura WiFi es deficiente en áreas operativas clave como bodegas, patios de servicio mecánico, áreas de exhibición de vehículos al aire libre, y despachos de islas de combustible.</p>
+
+<p>Finalmente, no existe redundancia de conectividad en ninguna ubicación. Si el proveedor de internet principal (ISP) sufre una avería en su infraestructura externa, la sucursal queda completamente incomunicada, sin capacidad de procesar tarjetas de crédito, consultar inventarios en línea ni comunicarse con la sede central.</p>
+
+<h4>5.1.4 Dispositivos Móviles y Movilidad</h4>
+<p>La fuerza de ventas, supervisores de estación y técnicos de campo de Casa Pellas operan actualmente bajo un modelo BYOD (Bring Your Own Device), donde utilizan sus teléfonos personales para fines laborales. Esta práctica, aunque aparentemente reduce costos de adquisición, introduce riesgos de seguridad inmanejables: dispositivos sin políticas de contraseña, sin cifrado, con aplicaciones personales instaladas junto a correo corporativo, y sin capacidad de borrado remoto en caso de robo o pérdida. No existe una plataforma MDM (Mobile Device Management) desplegada.</p>
+
+<p>Las tablets son inexistentes como herramienta corporativa formal. Algunos gerentes utilizan tablets de consumo personal (iPads o tablets Android de gama baja) sin configuración de perfil de trabajo, sin VPN, y sin restricciones de copia o captura de pantalla. Esto impide que la fuerza de ventas acceda de manera segura a catálogos de repuestos, inventarios de lubricantes o sistemas de facturación móvil desde la casa del cliente o la zona rural.</p>
+
+<h4>5.1.5 Impresoras, Gestión Documental y Periféricos</h4>
+<p>El parque de impresoras de Casa Pellas es un mosaico de modelos, marcas y tecnologías adquiridas de forma reactiva a lo largo de los años. Predominan las impresoras de inyección de tinta de consumo personal, distribuidas desordenadamente en escritorios individuales. Estas impresoras generan un costo por página impresa significativamente superior al de tecnología láser monocromática, además de requerir reemplazos frecuentes de cartuchos y ser propensas a obstrucciones de cabezales en climas cálidos y polvorientos como el de Nicaragua.</p>
+
+<p>Los procesos de archivo y gestión documental son predominantemente manuales y en papel. El escaneo de documentos, cuando ocurre, se realiza en equipos aislados sin integración a repositorios digitales centralizados. No existen políticas de impresión segura (Secure Print o Pull Print), lo que significa que un documento confidencial de nómina, finanzas o estrategia comercial puede ser olvidado en la bandeja de salida y leído por personal no autorizado.</p>
+
+<h4>5.1.6 Mantenimiento, Soporte Técnico y Gestión de Activos</h4>
+<p>El modelo de soporte técnico actual es eminentemente reactivo: el equipo de TI interviene únicamente cuando un usuario reporta una falla. No existe un programa de mantenimiento preventivo programado, ni un inventario centralizado y actualizado de activos de tecnología (hardware, software, licencias, garantías). Los contratos de soporte con proveedores locales son informales, sin SLA (Service Level Agreement) definido, lo que resulta en tiempos de respuesta que frecuentemente superan las cuatro horas para incidencias críticas, y en costos impredecibles por horas de servicio.</p>
+
+<h3>5.2 Impacto de las Deficiencias Actuales</h3>
+<p>Las deficiencias diagnosticadas no son problemas teóricos; se traducen en impactos cuantificables y cualificables sobre el negocio diario de Casa Pellas:</p>
+
+<p><strong>Productividad Laboral Degradada:</strong> Los colaboradores pierden en promedio 15 a 20 minutos diarios esperando el arranque de equipos, la apertura de aplicaciones pesadas, la recuperación de archivos desde discos lentos, o la reconexión a redes inestables. Multiplicado por 200 colaboradores y 240 días laborales anuales, esta pérdida representa miles de horas-hombre de productividad evaporada, equivalente a decenas de miles de dólares en costo de oportunidad.</p>
+
+<p><strong>Exposición a Ciberataques:</strong> Los sistemas operativos desactualizados, la ausencia de EDR, el uso de routers domésticos y la falta de segmentación de red convierten a Casa Pellas en un blanco atractivo para campañas de ransomware, phishing dirigido a ejecutivos (spear phishing), y filtración de datos de clientes y proveedores. Un solo incidente de ransomware podría paralizar operaciones por semanas y generar costos de rescate, recuperación y reputación superiores a los $100,000 USD.</p>
+
+<p><strong>Disponibilidad Operativa Comprometida:</strong> Las caídas de servidores o de enlaces de internet generan paralización inmediata de ventas en punto de venta, facturación electrónica ante el DGI (Dirección General de Ingresos), consulta de inventarios para ventas de vehículos, y coordinación logística de despacho de lubricantes. Cada hora de paralización de una estación de servicio representa pérdida directa de ingresos por combustible no vendido y clientes desviados a la competencia.</p>
+
+<p><strong>Competitividad Comercial Limitada:</strong> La imposibilidad de que la fuerza de ventas acceda a sistemas desde el campo retrasa la toma de decisiones comerciales, impide la facturación inmediata en visitas a clientes industriales, y reduce la capacidad de respuesta ante oportunidades de venta de flotas de vehículos o contratos de lubricantes.</p>
+
+<p><strong>Costos Operativos Ocultos Elevados:</strong> El mantenimiento de equipos obsoletos (reemplazo de discos HDD fallidos, reparación de laptops fuera de garantía, compra de consumibles de impresión de bajo rendimiento) genera un gasto acumulado anual que frecuentemente supera el costo de arrendamiento o adquisición de una flota moderna estandarizada, sin contar el valor residual de eficiencia y velocidad que esta última aportaría.</p>
+
+<h3>5.3 Entrevistas y Levantamiento de Información</h3>
+<p>Como parte del proceso de elaboración de esta propuesta, se realizaron entrevistas estructuradas con los siguientes actores clave de Casa Pellas: Director General, Gerente de TI, Gerentes regionales de ventas, Jefe de Taller principal, Coordinador de logística, Cajeros de estaciones de servicio, y Representantes de fuerza de ventas de lubricantes. Las principales dolencias reportadas fueron: lentitud extrema del sistema ERP en horas pico (9:00-11:00 a.m.), imposibilidad de imprimir facturas cuando falla el servidor local de estación, ausencia de WiFi en patios de servicio donde los técnicos consultan manuales de reparación en tablets personales, y frustración por tener que usar celulares personales para recibir órdenes de trabajo sin compensación ni seguridad.</p>
+
+<!-- SECCION 6 -->
+<h2>6. Propuesta de Nueva Arquitectura de Máquinas</h2>
+<h3>6.1 Filosofía de Diseño y Estándares Adoptados</h3>
+<p>La arquitectura tecnológica propuesta para Casa Pellas se fundamenta en cinco pilares filosóficos que guían todas las decisiones de diseño, selección de equipos y topología de red:</p>
+
+<p><strong>Modernización Tecnológica:</strong> Todos los componentes propuestos pertenecen a generaciones de hardware y software lanzadas entre 2024 y 2026, garantizando compatibilidad con estándares actuales de seguridad, eficiencia energética y rendimiento. Se elimina deliberadamente cualquier tecnología legacy que genere deuda técnica futura.</p>
+
+<p><strong>Estandarización Total:</strong> Se reduce la diversidad de marcas, modelos y configuraciones al mínimo indispensable. Para cada perfil de usuario (ejecutivo, administrativo, técnico de campo, cajero) existe exactamente uno o dos modelos estándar de laptop, tablet o celular. Esto simplifica drásticamente la administración, el soporte, el inventario de repuestos y las negociaciones de compra por volumen.</p>
+
+<p><strong>Centralización Administrativa:</strong> La gestión de la infraestructura se realiza desde una consola centralizada, ya sea en la nube (para MDM, WiFi, SD-WAN) o desde la sede central (para servidores, backups, políticas de grupo). Un administrador de TI en Managua puede desplegar una actualización de seguridad, cambiar una política de contraseñas o diagnosticar un problema de red en una estación de Chinandega sin desplazarse físicamente.</p>
+
+<p><strong>Seguridad por Diseño (Security by Design):</strong> La seguridad informática no se concibe como un complemento adicional, sino como una propiedad intrínseca de cada componente. Desde el cableado estructurado hasta el smartphone del vendedor, cada elemento incorpora controles de autenticación, cifrado, auditoría y resiliencia. Se adopta el principio de "mínimo privilegio": cada usuario y cada dispositivo tienen exactamente los accesos que necesitan para su función, ni más ni menos.</p>
+
+<p><strong>Escalabilidad Horizontal:</strong> La arquitectura permite crecer agregando nuevos elementos idénticos a los existentes, sin rediseñar la red ni reconfigurar los sistemas centrales. Si Casa Pellas abre cinco nuevas estaciones de servicio el próximo año, la implementación consiste en replicar un "kit estándar de sucursal" preconfigurado, reduciendo el tiempo de despliegue de semanas a días.</p>
+
+<h3>6.2 Arquitectura por Niveles Jerárquicos</h3>
+<p>Se propone una arquitectura de cuatro niveles jerárquicos, claramente diferenciados por su función, criticidad y equipamiento:</p>
+
+<h4>Nivel 1 — Data Center Central y Sede Corporativa (Managua)</h4>
+<p>Este nivel constituye el cerebro digital de Casa Pellas. Aloja el cluster de servidores virtualizados de alta disponibilidad, el almacenamiento centralizado (SAN/NAS), los sistemas de backup y replicación, el firewall perimetral de próxima generación, los switches core de distribución, y los controladores de servicios centralizados (Active Directory, DNS, DHCP, certificados digitales). La conectividad hacia el exterior se realiza mediante una fibra óptica dedicada de alta capacidad con IP pública fija. La energía está protegida por UPS trifásico de larga autonomía y generador diésel automático. La sala de servidores debe contar con aire acondicionado de precisión (18-22°C, 45-55% humedad), supresión de incendios con gas limpio, control de acceso biométrico y monitoreo ambiental 24x7.</p>
+
+<h4>Nivel 2 — Oficinas Regionales y Agencias Principales</h4>
+<p>Estas ubicaciones actúan como hubs regionales de conectividad y procesamiento. Cada una dispone de un servidor edge (servidor de borde) o unidad NAS de alta capacidad que replica localmente los archivos más utilizados por la región, reduciendo la latencia de acceso y permitiendo operación offline transitoria si se pierde el enlace WAN. El equipamiento de red incluye firewall/UTM de sucursal, switch de acceso administrable con VLANs por departamento (ventas, administración, taller), access points WiFi 6 administrados centralmente, y UPS monofásico para mantener operativos los equipos críticos durante cortes eléctricos breves. La conectividad WAN hacia la sede central se realiza mediante VPN cifrada sobre fibra óptica, con respaldo automático 4G/5G.</p>
+
+<h4>Nivel 3 — Estaciones de Servicio, Puntos Express y Bodegas</h4>
+<p>Estas ubicaciones de alta dispersión geográfica y operativa requieren equipamiento robusto pero simplificado. La estación de trabajo en punto de venta (POS) se implementa mediante mini PCs compactos (factor de forma micro) montados detrás del monitor o bajo mostrador, conectados a red cableada y WiFi. El router de sucursal es un dispositivo SD-WAN con 4G/LTE integrado como respaldo permanente de la fibra principal. Un access point WiFi 6 cubre la tienda de conveniencia y, en su caso, el patio de servicio. Un UPS de 1500VA protege el POS, el router y las cámaras IP. La administración remota permite que el equipo de TI en Managua monitoree el estado de la red, reinicie dispositivos y despliegue actualizaciones sin visita presencial.</p>
+
+<h4>Nivel 4 — Dispositivos Móviles y Usuarios Remotos</h4>
+<p>Este nivel abarca a los colaboradores que operan fuera de las instalaciones fijas: fuerza de ventas de lubricantes, promotores de repuestos, supervisores de estaciones, gerentes regionales, técnicos de garantías de vehículos. Cada colaborador recibe una laptop corporativa con VPN siempre activa (always-on), una tablet con perfil de trabajo corporativo (Android Enterprise o iOS Supervised), y/o un smartphone corporativo con MDM. Los dispositivos móviles cuentan con planes de datos 4G/5G que les permiten operar incluso en zonas rurales sin cobertura de WiFi corporativa. La seguridad es reforzada mediante cifrado de disco, autenticación biométrica, contenedores de trabajo aislados de aplicaciones personales, y capacidad de borrado remoto selectivo (solo datos corporativos, sin afectar fotos personales del colaborador).</p>
+
+<h3>6.3 Diagrama Lógico de Red Propuesta (Descripción Textual)</h3>
+<p>A continuación se describe la topología lógica de red propuesta para Casa Pellas, la cual puede ser representada gráficamente en el Anexo A por un diseñador de redes:</p>
+
+<div class="anexo-box">
+<strong>Topología Estrella Jerárquica con SD-WAN:</strong><br><br>
+<strong>Internet Pública</strong> se conecta a través de dos enlaces redundantes (Fibra ISP Principal + Fibra ISP Secundario o 4G/5G) hacia el <strong>Firewall Perimetral NGFW (Par en Alta Disponibilidad)</strong> ubicado en la Sede Central. Este firewall filtra todo el tráfico entrante y saliente, ejecuta IPS/IDS, y establece túneles VPN IPSec hacia todas las sucursales.<br><br>
+<strong>Switch Core (Capa 3)</strong> distribuye el tráfico interno hacia tres dominios principales:<br>
+1. <em>DMZ (Zona Desmilitarizada):</em> Aloja servicios expuestos controladamente a internet (portal de clientes, sincronización de datos con proveedores).<br>
+2. <em>Red Corporativa (VLANs internas):</em> Segmentada por departamentos (Finanzas VLAN 10, Operaciones VLAN 20, RRHH VLAN 30, TI VLAN 99). Cada VLAN tiene reglas de firewall interno que restringen el tráfico lateral (east-west).<br>
+3. <em>Red de Invitados e IoT:</em> Aislada completamente de la red corporativa, con acceso solo a internet y a servicios específicos en DMZ.<br><br>
+<strong>Servidores Virtualizados:</strong> Conectados al switch core a 10 Gbps, operando sobre VMware vSphere. Incluyen: Controladores de dominio (redundantes), servidores de archivos (SMB/NFS), bases de datos SQL para ERP, servidor de aplicaciones de negocio, servidor de backup Veeam, y servidor de impresión/uniflow.<br><br>
+<strong>Storage NAS/SAN:</strong> Conectado a 10 Gbps iSCSI/NFS, con replicación asíncrona diaria hacia un bucket de almacenamiento en la nube (Azure Blob o AWS S3) como copia off-site.<br><br>
+<strong>Oficinas Regionales:</strong> Conectadas mediante túneles VPN IPSec site-to-site a través de sus firewalls SD-WAN. Cada oficina regional tiene su propia LAN con VLANs locales que se extienden lógicamente desde la sede central mediante VXLAN o MPLS simplificado, permitiendo que un usuario en León acceda a un archivo en Managua como si estuviera en la misma red.<br><br>
+<strong>Estaciones de Servición:</strong> Conectadas mediante VPN dinámica (DMVPN o SD-WAN automático). El router SD-WAN monitorea la calidad del enlace fibra; si detecta latencia >200ms o pérdida de paquetes >5%, conmuta automáticamente el tráfico crítico al enlace 4G/5G en menos de 30 segundos.<br><br>
+<strong>Usuarios Móviles:</strong> Conectan mediante VPN SSL client-to-site desde sus laptops o tablets. La autenticación requiere certificado digital + factor de segundo factor (MFA via Microsoft Authenticator). Una vez autenticados, el tráfico se encamina por el túnel hacia el firewall central, donde se aplican las mismas políticas de filtrado que a un usuario en la oficina.
+</div>
+
+<!-- SECCION 7 -->
+<h2>7. Componentes de Hardware</h2>
+<h3>7.1 Servidores y Data Center</h3>
+<p>La selección de servidores ha sido realizada considerando un horizonte de utilidad de cinco años, con carga de trabajo mixta (virtualización, bases de datos, servicios de archivos, aplicaciones de negocio) y con crecimiento proyectado del 20% anual en volumen de datos y usuarios concurrentes.</p>
+
+<h4>Servidores para Data Center Central (2 unidades en cluster)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo base</td><td>Dell PowerEdge R750 o HPE ProLiant DL380 Gen10 Plus</td></tr>
+<tr><td>Chasis</td><td>2U rackmount, redundante, con rieles deslizantes</td></tr>
+<tr><td>Procesador</td><td>2x Intel Xeon Silver 4314 (16 núcleos físicos c/u, 32 hilos c/u, 2.4GHz base, 3.4GHz turbo)</td></tr>
+<tr><td>Memoria RAM</td><td>128GB DDR4-3200 ECC RDIMM (8x 16GB), expandible a 1TB</td></tr>
+<tr><td>Almacenamiento interno</td><td>8x SSD Dell 1.92TB SAS 12Gbps Read-Intensive en configuración RAID 10 + 1 hot spare global</td></tr>
+<tr><td>Controladora RAID</td><td>Dell PERC H755 (8GB cache NV, soporte RAID 0,1,5,6,10,50,60)</td></tr>
+<tr><td>Red integrada</td><td>4 puertos 1GbE RJ45 + 2 puertos 10GbE SFP+ (fibra óptica)</td></tr>
+<tr><td>Fuentes de poder</td><td>2x 1100W Platinum hot-plug redundantes (1+1)</td></tr>
+<tr><td>Virtualización</td><td>VMware vSphere 8 Standard o Microsoft Hyper-V 2022</td></tr>
+<tr><td>Gestión remota</td><td>iDRAC 9 Enterprise (KVM over IP, monitorización hardware, actualización remota de firmware)</td></tr>
+<tr><td>Garantía</td><td>5 años ProSupport con soporte 24x7 y técnico onsite al siguiente día laborable</td></tr>
+<tr><td>Precio unitario estimado</td><td>$18,500.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación técnica:</strong> La configuración dual-procesador con 32 núcleos físicos totales y 128GB de RAM permite consolidar al menos 50 máquinas virtuales de carga media simultáneamente, incluyendo controladores de dominio redundantes, servidores de archivos, bases de datos SQL, servidores de aplicaciones, terminales de escritorio remoto (RDS) y servidores de backup. La configuración RAID 10 ofrece el mejor equilibrio entre rendimiento de lectura/escritura y redundancia: puede soportar el fallo simultáneo de hasta 3 discos (dependiendo de cuáles) sin pérdida de datos. Los puertos 10GbE SFP+ garantizan que el storage y las VMs no sufran cuellos de botella de red cuando múltiples sucursales acceden concurrentemente.</p>
+
+<h4>Servidores para Sucursales Críticas (3 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo base</td><td>Dell PowerEdge T350 (torre) o HPE ProLiant ML30 Gen10 Plus</td></tr>
+<tr><td>Chasis</td><td>Torre 4U convertible a rack 5U, operación silenciosa para oficinas</td></tr>
+<tr><td>Procesador</td><td>Intel Xeon E-2314 (4 núcleos, 4 hilos, 2.8GHz base, 4.5GHz turbo)</td></tr>
+<tr><td>Memoria RAM</td><td>32GB DDR4-3200 ECC UDIMM (2x 16GB), expandible a 128GB</td></tr>
+<tr><td>Almacenamiento interno</td><td>4x SSD 480GB SATA 6Gbps en RAID 5 (1 disco de paridad)</td></tr>
+<tr><td>Controladora RAID</td><td>Controladora integrada Intel VROC o PERC S150</td></tr>
+<tr><td>Red integrada</td><td>2 puertos 1GbE RJ45 con teaming/balanceo</td></tr>
+<tr><td>Fuentes de poder</td><td>2x 450W hot-plug redundantes</td></tr>
+<tr><td>Rol principal</td><td>Controlador de dominio secundario (replica), repositorio local de archivos (DFS), punto de distribución de actualizaciones WSUS, réplica de backup Veeam</td></tr>
+<tr><td>Garantía</td><td>5 años ProSupport NBD</td></tr>
+<tr><td>Precio unitario estimado</td><td>$6,200.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación técnica:</strong> Estos servidores de borde permiten que las oficinas regionales operen autónomamente durante interrupciones del enlace WAN hacia Managua. Los usuarios locales pueden autenticarse, acceder a archivos compartidos regionales y continuar trabajando en documentos. Cuando el enlace se restaura, los cambios se sincronizan automáticamente mediante DFS Replication o la herramienta de replicación del NAS. La forma torre permite su instalación en oficinas sin sala de servidores dedicada, operando con niveles de ruido inferiores a 35 dB.</p>
+
+<h4>Almacenamiento NAS Central (2 unidades en replicación)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Synology RackStation RS1221+ o equivalente QNAP TS-1273AU</td></tr>
+<tr><td>Bahías</td><td>12 bahías hot-swap 3.5"/2.5" SATA/SAS</td></tr>
+<tr><td>Configuración</td><td>8x HDD 4TB Enterprise en RAID 6 (2 discos de paridad) + 2x SSD 960GB cache de lectura/escritura (RW cache)</td></tr>
+<tr><td>Capacidad útil</td><td>Aproximadamente 24TB con redundancia dual</td></tr>
+<tr><td>Conectividad</td><td>4x 1GbE RJ45 (agregación de enlaces) + 1x 10GbE SFP+ opcional</td></tr>
+<tr><td>Protocolos</td><td>SMB 3.1.1, NFS v4, iSCSI, FTP, WebDAV, rsync</td></tr>
+<tr><td>Replicación</td><td>Snapshots locales cada 4 horas, réplica asíncrona a NAS secundario y a cloud (Azure Blob via Cloud Sync)</td></tr>
+<tr><td>Precio unitario estimado</td><td>$3,800.00 USD (incluye discos enterprise)</td></tr>
+</table>
+
+<h3>7.2 Laptops y Estaciones de Trabajo</h3>
+<p>La estandarización de equipos de usuario final es crítica para reducir costos de soporte y garantizar una experiencia uniforme. Se han definido cuatro perfiles de usuario, cada uno con un modelo específico seleccionado:</p>
+
+<h4>Perfil 1 — Ejecutivos, Directores y Gerencias (15 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Dell Latitude 7430 o HP EliteBook 840 G9</td></tr>
+<tr><td>Procesador</td><td>Intel Core i7-1265U (10 núcleos: 2 de rendimiento + 8 de eficiencia, hasta 4.8GHz)</td></tr>
+<tr><td>Memoria</td><td>16GB DDR4-3200 (soporta 32GB)</td></tr>
+<tr><td>Almacenamiento</td><td>512GB SSD NVMe Gen4 (lectura >3,500 MB/s)</td></tr>
+<tr><td>Pantalla</td><td>14" Full HD (1920x1080) IPS antirreflejo, 300 nits</td></tr>
+<tr><td>Gráficos</td><td>Intel Iris Xe (compartida), soporta 3 monitores externos</td></tr>
+<tr><td>Conectividad</td><td>WiFi 6E (802.11ax tri-banda), Bluetooth 5.2, LTE Cat16 opcional</td></tr>
+<tr><td>Puertos</td><td>2x Thunderbolt 4, 1x USB-A 3.2, 1x HDMI 2.0, lector microSD, jack audio</td></tr>
+<tr><td>Seguridad</td><td>TPM 2.0, lector de huella dactilar integrado, cámara IR con Windows Hello facial, ranura Noble lock</td></tr>
+<tr><td>Batería</td><td>4 celdas 58Wh, autonomía 10-12 horas uso mixto</td></tr>
+<tr><td>Sistema operativo</td><td>Windows 11 Pro 64-bit (licencia incluida)</td></tr>
+<tr><td>Garantía</td><td>3 años ProSupport con respuesta onsite al siguiente día laborable</td></tr>
+<tr><td>Precio unitario estimado</td><td>$1,450.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación:</strong> Los ejecutivos requieren equipos ligeros (<1.4 kg), con autonomía para jornadas completas de reuniones fuera de oficina, y con capacidad de conectarse a múltiples pantallas en sala de juntas. El WiFi 6E permite conexión en banda de 6GHz, libre de congestión, ideal para videoconferencias 4K en Teams. El lector de huella y Windows Hello agilizan el inicio de sesión sin contraseñas memorables.</p>
+
+<h4>Perfil 2 — Administrativos, Contabilidad y RRHH (35 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Dell Latitude 5430 o HP ProBook 440 G9</td></tr>
+<tr><td>Procesador</td><td>Intel Core i5-1235U (10 núcleos, hasta 4.4GHz)</td></tr>
+<tr><td>Memoria</td><td>16GB DDR4-3200</td></tr>
+<tr><td>Almacenamiento</td><td>256GB SSD NVMe Gen4</td></tr>
+<tr><td>Pantalla</td><td>14" Full HD IPS, 250 nits</td></tr>
+<tr><td>Conectividad</td><td>WiFi 6, Bluetooth 5.1</td></tr>
+<tr><td>Seguridad</td><td>TPM 2.0, ranura para cable Kensington</td></tr>
+<tr><td>Sistema operativo</td><td>Windows 11 Pro</td></tr>
+<tr><td>Garantía</td><td>3 años onsite NBD</td></tr>
+<tr><td>Precio unitario estimado</td><td>$980.00 USD</td></tr>
+</table>
+
+<h4>Perfil 3 — Técnicos de Campo, Almacén y Logística (20 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo base</td><td>Dell Latitude 5430 con funda protectora semi-rugged; alternativa premium: Dell Latitude 7330 Rugged</td></tr>
+<tr><td>Procesador</td><td>Intel Core i5-1235U (10 núcleos, hasta 4.4GHz)</td></tr>
+<tr><td>Memoria</td><td>16GB DDR4-3200</td></tr>
+<tr><td>Almacenamiento</td><td>256GB SSD NVMe</td></tr>
+<tr><td>Pantalla</td><td>14" Full HD táctil (para técnicos que requieren firmas digitales o diagnóstico)</td></tr>
+<tr><td>Conectividad</td><td>WiFi 6, Bluetooth 5.1, 4G LTE integrado (SIM slot)</td></tr>
+<tr><td>Seguridad</td><td>TPM 2.0, smart card reader opcional</td></tr>
+<tr><td>Garantía</td><td>3 años onsite NBD + cobertura de daños accidentales (ADP) por derrames y caídas</td></tr>
+<tr><td>Precio unitario estimado</td><td>$1,150.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación:</strong> Los técnicos de campo operan en entornos hostiles: talleres mecánicos con grasa, bodegas con polvo, y estaciones de servicio expuestas a climas cálidos y lluvia. El LTE integrado garantiza conectividad en zonas sin WiFi corporativa, permitiendo consultar catálogos de repuestos, registrar órdenes de trabajo y fotografiar evidencia de garantías directamente al sistema.</p>
+
+<h4>Perfil 4 — Punto de Venta, Recepciones y Mostradores (25 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Dell OptiPlex 3000 Micro o HP Elite Mini 800 G9</td></tr>
+<tr><td>Factor de forma</td><td>Micro desktop (1.2 litros), montaje VESA detrás de monitor</td></tr>
+<tr><td>Procesador</td><td>Intel Core i5-12500T (6 núcleos, 12 hilos, hasta 4.4GHz, TDP 35W)</td></tr>
+<tr><td>Memoria</td><td>16GB DDR4-3200 SO-DIMM</td></tr>
+<tr><td>Almacenamiento</td><td>256GB SSD NVMe</td></tr>
+<tr><td>Conectividad</td><td>WiFi 6, Bluetooth 5.2, 1GbE RJ45</td></tr>
+<tr><td>Puertos</td><td>3x USB-A, 1x USB-C, 1x DP 1.4, 1x HDMI, RJ45</td></tr>
+<tr><td>Sistema operativo</td><td>Windows 11 IoT Enterprise o Windows 11 Pro</td></tr>
+<tr><td>Garantía</td><td>3 años onsite NBD</td></tr>
+<tr><td>Precio unitario estimado</td><td>$720.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación:</strong> El factor de forma micro permite eliminar el "desorden de cables" bajo mostradores de recepción y puntos de venta, liberando espacio físico y mejorando la estética de atención al cliente. Su bajo consumo energético (35W TDP) reduce la carga térmica en áreas cerradas y el gasto eléctrico acumulado en 25 ubicaciones.</p>
+
+<h3>7.3 Tablets Corporativas</h3>
+<h4>Perfil 1 — Fuerza de Ventas y Promotores (12 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Microsoft Surface Pro 9 (5G/LTE) o Apple iPad Pro 11" M2 (WiFi + Cellular)</td></tr>
+<tr><td>Procesador</td><td>Intel Core i5-1235U (Surface) / Apple M2 8-core (iPad)</td></tr>
+<tr><td>Memoria/Almacenamiento</td><td>8GB RAM / 256GB SSD (Surface) o 128GB/256GB (iPad)</td></tr>
+<tr><td>Pantalla</td><td>13" PixelSense 2880x1920 120Hz (Surface) / 11" Liquid Retina 2388x1668 120Hz (iPad)</td></tr>
+<tr><td>Conectividad</td><td>WiFi 6E, Bluetooth 5.1, 5G/LTE</td></tr>
+<tr><td>Accesorios</td><td>Teclado Type Cover + Surface Pen / Magic Keyboard + Apple Pencil 2</td></tr>
+<tr><td>Sistema/Gestión</td><td>Windows 11 Pro con Microsoft Intune / iPadOS 16+ con Apple Business Manager</td></tr>
+<tr><td>Precio unitario estimado</td><td>$1,400.00 USD</td></tr>
+</table>
+
+<h4>Perfil 2 — Gerentes de Campo y Supervisores (8 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Samsung Galaxy Tab S9+ o iPad Air M1 (WiFi + Cellular)</td></tr>
+<tr><td>Pantalla</td><td>12.4" AMOLED 120Hz HDR10+ / 10.9" Liquid Retina</td></tr>
+<tr><td>Conectividad</td><td>WiFi 6, 5G</td></tr>
+<tr><td>Accesorios</td><td>Teclado libro + S Pen / Magic Keyboard + Apple Pencil</td></tr>
+<tr><td>Gestión</td><td>Samsung Knox / Apple Business Manager</td></tr>
+<tr><td>Precio unitario estimado</td><td>$900.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación:</strong> Las tablets son el dispositivo ideal para la fuerza de ventas de lubricantes y repuestos que visitan clientes industriales (talleres, flotas de transporte, agricultura). Permiten mostrar catálogos interactivos, capturar firmas digitales en órdenes de compra, fotografiar equipos para diagnóstico de filtros/lubricantes, y consultar inventario en tiempo real. La gestión corporativa garantiza que, si el dispositivo es robado, los datos de clientes y precios especiales puedan ser borrados remotamente.</p>
+
+<h3>7.4 Celulares y Movilidad Corporativa</h3>
+<h4>Perfil 1 — Directores, Gerentes Generales y Altos Ejecutivos (10 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Apple iPhone 15 Pro o Samsung Galaxy S24 Ultra</td></tr>
+<tr><td>Almacenamiento</td><td>256GB</td></tr>
+<tr><td>Conectividad</td><td>5G Sub-6GHz/mmWave, WiFi 6E, Bluetooth 5.3, NFC, UWB</td></tr>
+<tr><td>Seguridad</td><td>Face ID / Ultrasonic Fingerprint, Secure Enclave / Knox Vault, cifrado de disco AES-256</td></tr>
+<tr><td>Gestión</td><td>Inscripción en MDM corporativo (Microsoft Intune o VMware Workspace ONE)</td></tr>
+<tr><td>Garantía</td><td>2 años + cobertura de daños accidentales (AppleCare+ / Samsung Care+)</td></tr>
+<tr><td>Precio unitario estimado</td><td>$1,100.00 USD</td></tr>
+</table>
+
+<h4>Perfil 2 — Supervisores, Jefes de Taller y Coordinadores (25 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Apple iPhone 15 o Samsung Galaxy A55 5G</td></tr>
+<tr><td>Almacenamiento</td><td>128GB</td></tr>
+<tr><td>Conectividad</td><td>5G, WiFi 6</td></tr>
+<tr><td>Gestión</td><td>MDM corporativo con contenedor de trabajo</td></tr>
+<tr><td>Garantía</td><td>2 años</td></tr>
+<tr><td>Precio unitario estimado</td><td>$830.00 USD (iPhone) / $350.00 USD (Samsung A55)</td></tr>
+</table>
+
+<h4>Perfil 3 — Fuerza de Ventas, Promotores y Delivery (30 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Samsung Galaxy A35 5G o Motorola Moto G84 5G</td></tr>
+<tr><td>Almacenamiento</td><td>128GB (expandible microSD)</td></tr>
+<tr><td>Conectividad</td><td>5G, WiFi 6</td></tr>
+<tr><td>Resistencia</td><td>IP67 (sumergible 1m por 30 min, resistente a polvo)</td></tr>
+<tr><td>Gestión</td><td>MDM con contenedor de trabajo separado de datos personales</td></tr>
+<tr><td>Garantía</td><td>2 años</td></tr>
+<tr><td>Precio unitario estimado</td><td>$320.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación de MDM:</strong> La gestión centralizada de dispositivos móviles (MDM) es no negociable en esta propuesta. Cada smartphone corporativo se inscribe en la plataforma MDM antes de ser entregado al colaborador. Esto permite: (a) configuración automática de correo electrónico, calendario, contactos corporativos, WiFi y VPN sin intervención del usuario; (b) instalación silenciosa de aplicaciones de negocio (ERP móvil, CRM, firmas digitales); (c) aplicación obligatoria de PIN/biometría para desbloqueo; (d) bloqueo de funciones riesgosas como jailbreak/root, transferencia de datos por Bluetooth no autorizada, o almacenamiento en nubes personales no corporativas; (e) geolocalización aproximada para rastreo de rutas de ventas y verificación de visitas a clientes; (f) borrado selectivo remoto (wipe) de solo el contenedor corporativo, preservando fotos y contactos personales del empleado en caso de devolución o robo.</p>
+
+<h3>7.5 Impresoras, Escáneres y Gestión Documental</h3>
+<h4>Perfil 1 — Multifunción Departamental de Alta Capacidad (8 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>HP LaserJet Enterprise MFP M634dn o Canon imageRUNNER ADVANCE C3525i (color)</td></tr>
+<tr><td>Funciones</td><td>Impresión, copia, escaneo a color, fax digital (envío por email)</td></tr>
+<tr><td>Velocidad</td><td>61 ppm B/N; 25 ppm color (Canon) o 61 ppm B/N (HP monocromo)</td></tr>
+<tr><td>Resolución</td><td>1200x1200 dpi impresión; 600x600 dpi escaneo (hasta 1200 dpi interpolado)</td></tr>
+<tr><td>Ciclo mensual</td><td>Hasta 300,000 páginas</td></tr>
+<tr><td>Conectividad</td><td>Ethernet Gigabit, WiFi opcional, USB 3.0, host USB frontal</td></tr>
+<tr><td>Seguridad</td><td>Secure Boot, cifrado de disco duro integrado, PIN printing, autenticación LDAP/Active Directory, Secure Pull Print</td></tr>
+<tr><td>Gestión</td><td>HP JetIntelligence con JetAdvantage / Canon uniFLOW Online</td></tr>
+<tr><td>Consumible estándar</td><td>Tóner de alta capacidad 20,000 páginas (HP 656X) o 19,000 páginas (Canon NPG-67)</td></tr>
+<tr><td>Precio unitario estimado</td><td>$3,200.00 USD</td></tr>
+</table>
+
+<h4>Perfil 2 — Multifunción de Grupo de Trabajo (15 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>HP LaserJet Pro MFP M428fdw o Brother MFC-L6900DW</td></tr>
+<tr><td>Funciones</td><td>Impresión, copia, escaneo, fax</td></tr>
+<tr><td>Velocidad</td><td>40 ppm</td></tr>
+<tr><td>Conectividad</td><td>Ethernet, WiFi, WiFi Direct, USB 2.0</td></tr>
+<tr><td>Escaneo</td><td>Dúplex automático (ADF 50 hojas), escaneo a email/SMB/cloud</td></tr>
+<tr><td>Seguridad</td><td>Impresión segura con PIN, cifrado de datos en tránsito</td></tr>
+<tr><td>Consumible</td><td>Tóner de 10,000 páginas</td></tr>
+<tr><td>Precio unitario estimado</td><td>$850.00 USD</td></tr>
+</table>
+
+<h4>Perfil 3 — Impresora de Punto de Venta y Recepción (20 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>HP LaserJet Pro M203dw o Canon LBP6230dw</td></tr>
+<tr><td>Función</td><td>Impresión simplex/dúplex automático</td></tr>
+<tr><td>Velocidad</td><td>30 ppm</td></tr>
+<tr><td>Conectividad</td><td>Ethernet, WiFi, WiFi Direct</td></tr>
+<tr><td>Consumible</td><td>Tóner de 1,600 páginas estándar; alto rendimiento 3,500 páginas</td></tr>
+<tr><td>Precio unitario estimado</td><td>$280.00 USD</td></tr>
+</table>
+
+<h4>Perfil 4 — Impresora de Etiquetas Industrial (12 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Zebra ZD421 (térmica directa) o TSC TE210</td></tr>
+<tr><td>Ancho máximo</td><td>104mm (4 pulgadas)</td></tr>
+<tr><td>Resolución</td><td>203 dpi (estándar) o 300 dpi (opcional para códigos pequeños)</td></tr>
+<tr><td>Velocidad</td><td>6 pulgadas por segundo</td></tr>
+<tr><td>Conectividad</td><td>USB 2.0, Ethernet 10/100, Bluetooth 4.1</td></tr>
+<tr><td>Uso principal</td><td>Etiquetas de inventario de lubricantes/repuestos, tickets de servicio, códigos de barras para despacho, etiquetas de precios para tienda express</td></tr>
+<tr><td>Precio unitario estimado</td><td>$420.00 USD</td></tr>
+</table>
+
+<h4>Perfil 5 — Escáneres de Documentos de Alta Velocidad (5 unidades)</h4>
+<table>
+<tr><th>Característica</th><th>Especificación</th></tr>
+<tr><td>Modelo</td><td>Fujitsu fi-7160 o Canon DR-C230</td></tr>
+<tr><td>Velocidad</td><td>60 ppm / 120 imágenes por minuto (ipm) en dúplex</td></tr>
+<tr><td>ADF</td><td>Alimentador automático de 80 hojas</td></tr>
+<tr><td>Resolución</td><td>600 dpi óptico</td></tr>
+<tr><td>Software incluido</td><td>Abbyy FineReader OCR (reconocimiento óptico de caracteres) para conversión a PDF editable y searchable; drivers TWAIN/ISIS</td></tr>
+<tr><td>Destino de escaneo</td><td>Carpeta de red, correo electrónico, SharePoint, FTP, repositorio documental</td></tr>
+<tr><td>Precio unitario estimado</td><td>$1,100.00 USD</td></tr>
+</table>
+
+<p><strong>Justificación de Impresión Segura (Pull Print):</strong> Casa Pellas maneja información altamente sensible: estados financieros, nóminas, estrategias de precios de combustibles, datos de clientes corporativos con crédito. La impresión tradicional envía el documento a la impresora inmediatamente, quedando expuesto en la bandeja. Con Pull Print, el usuario envía el trabajo a una cola virtual central; solo cuando se acerca a cualquier impresora multifunción de la red y se autentica con su tarjeta RFID o PIN personal, la impresora libera el documento. Esto elimina impresiones abandonadas, reduce consumo de papel y tóner en 25-30%, y asegura la confidencialidad.</p>
+
+<!-- SECCION 8 -->
+<h2>8. Infraestructura de Red y Conectividad</h2>
+<h3>8.1 Internet por Cable — ISP Dedicado y Enlaces de Respaldos</h3>
+<p>La conectividad a internet es el sistema circulatorio de la empresa digital. Sin enlaces robustos, redundantes y de baja latencia, ninguna de las inversiones en servidores, laptops o software generará valor. Se propone una estrategia de triple redundancia: fibra óptica dedicada como primario, fibra alternativa o radio enlace como secundario, y 4G/5G como terciario de emergencia.</p>
+
+<h4>Sede Central — Managua</h4>
+<p>Se contrata un enlace de <strong>fibra óptica dedicada simétrica de 500 Mbps</strong> (igual velocidad de subida y bajada) con un SLA contractual de disponibilidad del 99.9% medido mensualmente. La simetría es crucial porque la sede central no solo consume datos (descarga), sino que sirve datos a todas las sucursales (subida) mediante VPNs, replicación de archivos y servicios en la nube híbrida. El proveedor recomendado es Claro Empresas o Tigo Business, evaluando cobertura de fibra en el edificio sede. Se incluye una <strong>IP pública fija</strong> (bloque /29 con 5 IPs utilizables) para hospedar servicios de VPN entrante, correo seguro y portal web. El contrato mínimo recomendado es de 36 meses, con cláusulas de penalización por incumplimiento de SLA (descuento en mensualidad proporcional al downtime).</p>
+
+<h4>Oficinas Regionales (7 ubicaciones)</h4>
+<p>Cada oficina regional recibe un enlace de <strong>fibra óptica dedicada simétrica de 200 Mbps</strong> con IP pública fija. Esta velocidad soporta sin problemas el tráfico de 15-25 usuarios concurrentes accediendo a ERP, videoconferencias, correo y replicación de archivos hacia la sede central. La IP fija permite establecer túneles VPN site-to-site estables, donde la oficina regional siempre se conecta a la misma IP de sede central y viceversa.</p>
+
+<h4>Estaciones de Servicio y Puntos de Venta (25 ubicaciones)</h4>
+<p>Para estas ubicaciones de menor densidad de usuarios pero alta criticidad comercial, se propone:</p>
+<ul>
+<li><strong>Primario:</strong> Fibra óptica o cable coaxial empresarial de 100 Mbps simétricos, según disponibilidad geográfica del ISP en la zona.</li>
+<li><strong>Secundario (zonas sin fibra):</strong> Radio enlace dedicado punto-a-punto de 50 Mbps (requiere línea de vista a una torre cercana) o 4G/5G empresarial ilimitado con antena direccional externa.</li>
+<li><strong>SD-WAN:</strong> El router de sucursal balancea automáticamente el tráfico y realiza failover sin intervención humana.</li>
+</ul>
+
+<h3>8.2 Red WiFi Empresarial</h3>
+<p>La red inalámbrica propuesta para Casa Pellas abandona el modelo residencial de "un router con WiFi" y adopta una arquitectura enterprise con controladora centralizada en la nube, múltiples SSIDs segmentados, roaming sin interrupción y administración remota.</p>
+
+<h4>Arquitectura WiFi Propuesta</h4>
+<p><strong>Controladora en la nube:</strong> Se selecciona entre Cisco Meraki Dashboard, Ubiquiti UniFi Cloud o Aruba Instant On, según evaluación final de licencias y costos totales de propiedad. La controladora permite que un administrador en Managua configure, monitoree y actualice firmware de todos los access points del país desde un navegador web o app móvil.</p>
+
+<p><strong>SSIDs desplegados:</strong></p>
+<ul>
+<li><strong>CasaPellas_Corp:</strong> Red corporativa con autenticación WPA2-Enterprise (802.1X) usando credenciales de Active Directory o certificados digitales. Asignada a VLAN 10 (Finanzas), VLAN 20 (Operaciones), VLAN 30 (RRHH) según grupo de usuario. Ancho de banda mínimo garantizado 50 Mbps por usuario.</li>
+<li><strong>CasaPellas_Invitados:</strong> Red para clientes, proveedores y visitantes. Portal cautivo con términos de uso, ancho de banda limitado a 10 Mbps por dispositivo, aislamiento total de red corporativa (client isolation), y expiración de sesión tras 4 horas.</li>
+<li><strong>CasaPellas_IoT:</strong> Red dedicada para dispositivos especiales: impresoras de red, cámaras IP futuras, sensores de tanques, pantallas digitales de precios de combustible. Sin acceso a internet salvo puertos específicos whitelistados. Asignada a VLAN 90.</li>
+</ul>
+
+<h4>Equipamiento de Access Points</h4>
+<table>
+<tr><th>Ubicación</th><th>Cantidad</th><th>Modelo tipo</th><th>Cobertura</th></tr>
+<tr><td>Sede Central (3,500 m²)</td><td>6</td><td>WiFi 6E tri-banda de techo</td><td>Oficinas, sala de juntas, comedor, estacionamiento techado</td></tr>
+<tr><td>Oficinas Regionales (c/u)</td><td>2-3</td><td>WiFi 6 de techo</td><td>Área administrativa, sala de reuniones, bodega pequeña</td></tr>
+<tr><td>Estaciones de Servicio (c/u)</td><td>2</td><td>WiFi 6 (1 interior, 1 exterior resistente)</td><td>Tienda de conveniencia, patio de islas, oficina local</td></tr>
+<tr><td>Agencias de Vehículos (c/u)</td><td>3-4</td><td>WiFi 6 (interior + exterior)</td><td>Showroom, área de negocios, taller mecánico, repuestos</td></tr>
+</table>
+
+<p><strong>Características avanzadas:</strong> Roaming sin interrupción entre access points mediante estándares 802.11k (información de vecinos), 802.11v (transición asistida) y 802.11r (fast roaming). Esto permite que un gerente camine desde la oficina hasta el showroom manteniendo una videollamada de Teams sin caídas. Balanceo automático de carga: si un AP tiene 40 clientes conectados y otro 5, la controladora redirige nuevas conexiones al AP menos cargado. Heatmaps de cobertura generados automáticamente para identificar zonas muertas y planear adición de APs.</p>
+
+<h3>8.3 Plan Celular Corporativo y 5G</h3>
+<p>El plan celular corporativo no es un simple "paquete de minutos y datos"; es una plataforma de productividad móvil integrada. Se negocia con Claro Nicaragua o Tigo Nicaragua (se recomienda dual-SIM en dispositivos de alta gerencia para cobertura complementaria).</p>
+
+<h4>Estructura de Planes y Líneas</h4>
+<table>
+<tr><th>Perfil de Usuario</th><th>Cantidad de Líneas</th><th>Plan Mensual</th><th>Datos Móviles</th><th>Minutos</th><th>Hotspot</th><th>Roaming CA</th></tr>
+<tr><td>Directores y Gerentes Generales</td><td>10</td><td>Premium Ilimitado</td><td>Datos ilimitados (50GB alta velocidad, luego reducido)</td><td>Ilimitados</td><td>20GB</td><td>Incluido</td></tr>
+<tr><td>Supervisores, Jefes de Taller, Coordinadores</td><td>25</td><td>Negocios 50GB</td><td>50GB alta velocidad</td><td>Ilimitados</td><td>10GB</td><td>No incluido (opcional)</td></tr>
+<tr><td>Fuerza de Ventas, Promotores, Técnicos de Campo</td><td>30</td><td>Negocios 30GB</td><td>30GB alta velocidad</td><td>Ilimitados</td><td>5GB</td><td>No incluido</td></tr>
+<tr><td>Tablets Corporativas e IoT</td><td>20</td><td>Datos 10GB</td><td>10GB compartido por pool</td><td>Bloqueados</td><td>No aplica</td><td>No incluido</td></tr>
+</table>
+
+<p><strong>Características administrativas del plan corporativo:</strong> Portal empresarial de administración donde el departamento de TI de Casa Pellas puede: (a) agregar, suspender o cancelar líneas en tiempo real; (b) asignar límites de consumo por línea (ej. máximo $20 en roaming) con alertas SMS al administrador; (c) compartir datos entre líneas del mismo grupo (data pooling), de modo que si un vendedor consume 5GB y otro 45GB del pool de 30GB c/u, no hay sobrecostos; (d) descargar reportes detallados de consumo por centro de costos para asignación contable; (e) aplicar roaming internacional controlado para gerentes que visitan El Salvador, Honduras, Costa Rica o Guatemala en reuniones regionales.</p>
+
+<!-- SECCION 9 -->
+<h2>9. Detalles Técnicos de Componentes de Red</h2>
+<h3>9.1 Firewall Perimetral y UTM (Unified Threat Management)</h3>
+<table>
+<tr><th>Característica</th><th>Especificación Sede Central</th><th>Especificación Sucursal</th></tr>
+<tr><td>Modelo</td><td>Fortinet FortiGate 100F (par en HA)</td><td>Fortinet FortiGate 40F o Cisco Meraki MX68</td></tr>
+<tr><td>Throughput firewall</td><td>20+ Gbps</td><td>1+ Gbps</td></tr>
+<tr><td>Throughput VPN IPSec</td><td>4.5 Gbps</td><td>300 Mbps</td></tr>
+<tr><td>Túneles VPN máximos</td><td>2,500</td><td>50</td></tr>
+<tr><td>Funciones de seguridad</td><td>NGFW, IPS, AV, Web Filter, DNS Filter, Sandbox (FortiSandbox Cloud), SD-WAN, SSL inspection</td><td>NGFW básico, IPS, AV, SD-WAN, 4G/LTE integrado</td></tr>
+<tr><td>Puertos</td><td>16x GE RJ45, 8x GE SFP, 2x 10GE SFP+</td><td>5x GE RJ45, 1x LTE</td></tr>
+<tr><td>Alta disponibilidad</td><td>Cluster activo-pasivo con heartbeat dedicado</td><td>Failover automático a 4G si cae fibra</td></tr>
+<tr><td>Precio unitario</td><td>$4,200.00 USD (c/u, requiere 2)</td><td>$680.00 USD</td></tr>
+</table>
+
+<h3>9.2 Switches de Red Corporativa</h3>
+<table>
+<tr><th>Característica</th><th>Switch Core Sede</th><th>Switch Acceso Sucursal</th></tr>
+<tr><td>Modelo</td><td>Cisco Catalyst 9300-24P o Aruba CX 6300</td><td>Cisco Catalyst 9200-24P o Ubiquiti UniFi Switch Pro 24 PoE</td></tr>
+<tr><td>Puertos</td><td>24x 1GbE PoE+ + 4x 10GbE SFP+</td><td>24x 1GbE PoE+ + 2x SFP uplink</td></tr>
+<tr><td>Capa OSI</td><td>Capa 3 (routing IP, OSPF, VRRP)</td><td>Capa 2+ (switching, VLANs, ACLs básicas)</td></tr>
+<tr><td>PoE presupuesto</td><td>740W total (suficiente para 12 APs + teléfonos IP)</td><td>400W total (suficiente para 4 APs + cámaras)</td></tr>
+<tr><td>Administración</td><td>DNA Center / CLI / SNMP</td><td>Cloud dashboard / aplicación local</td></tr>
+<tr><td>Precio unitario</td><td>$4,500.00 USD</td><td>$1,200.00 USD</td></tr>
+</table>
+
+<h3>9.3 Cableado Estructurado y Certificación</h3>
+<p>Toda nueva instalación de red cableada en Casa Pellas debe ejecutarse con cable <strong>Categoría 6A (CAT6A)</strong>, blindado (STP) o no blindado (UTP) según entorno electromagnético. El CAT6A soporta velocidades de 10 Gigabits por segundo (10GBase-T) hasta 100 metros de distancia, asegurando que la infraestructura de cableado no requiera reemplazo cuando en 3-5 años se migre a switches 10GbE en acceso.</p>
+
+<p>El backbone de fibra óptica entre switches de edificios o pisos utiliza cable <strong>multimodo OM4</strong>, soportando 10Gbps hasta 550 metros y 40/100Gbps en distancias menores. Las terminaciones deben ser de tipo LC duplex con polish UPC para minimizar pérdidas por reflexión.</p>
+
+<p>Todos los puntos de red (estimados 400+ puntos en sede central y 20-30 por sucursal nueva) deben ser certificados con un analizador de cableado de nivel profesional (Fluke DSX-5000 o equivalente). El certificado debe reportar para cada punto: longitud del cable, atenuación por inserción, diafonía near-end (NEXT), diafonía far-end (FEXT), retardo de propagación, skew entre pares, e impedancia característica. Solo los puntos que cumplan con los límites de la norma TIA-568-D serán aceptados como entregables de la obra.</p>
+
+<!-- SECCION 10 -->
+<h2>10. Características y Beneficios de los Equipos Propuestos</h2>
+<h3>10.1 Rendimiento y Productividad</h3>
+<p>Los equipos propuestos incorporan tecnologías de última generación que se traducen en mejoras tangibles de productividad:</p>
+<ul>
+<li><strong>SSD NVMe Gen4:</strong> Velocidades de lectura secuencial superiores a 3,500 MB/s, permitiendo el arranque completo de Windows 11 en menos de 15 segundos y la apertura de aplicaciones pesadas (ERP, Excel con macros, Power BI) en 2-3 segundos.</li>
+<li><strong>Procesadores híbridos Intel 12th Gen y superiores:</strong> Arquitectura big.LITTLE con núcleos de rendimiento (P-cores) para tareas pesadas y núcleos de eficiencia (E-cores) para tareas en segundo plano, optimizando batería y temperatura.</li>
+<li><strong>WiFi 6E:</strong> En sede central, permite densidades de 1,000+ dispositivos simultáneos sin degradación, ideal para eventos, capacitaciones o auditorías externas donde muchos visitantes requieren conectividad.</li>
+<li><strong>Impresoras de 40-61 ppm:</strong> Un informe financiero de 50 páginas se imprime en menos de un minuto, versus 3-4 minutos en impresoras antiguas de 8-12 ppm.</li>
+</ul>
+
+<h3>10.2 Seguridad Integrada de Fábrica</h3>
+<ul>
+<li><strong>TPM 2.0 (Trusted Platform Module):</strong> Chip criptográfico integrado en la motherboard que almacena claves de cifrado, certificados y credenciales de Windows Hello de forma aislada del sistema operativo. Es requisito obligatorio para Windows 11 y para habilitar BitLocker sin intervención del usuario.</li>
+<li><strong>Cifrado de disco completo (FDE):</strong> BitLocker en Windows (AES-256-XTS) y FileVault en macOS/iPad (si aplica). Si una laptop es robada de un vehículo o estación de servicio, los datos son irrecuperables sin la clave de recuperación almacenada en Active Directory.</li>
+<li><strong>Secure Boot y DMA Protection:</strong> Garantiza que solo firmware y sistemas operativos firmados digitalmente por Microsoft o el fabricante puedan arrancar, bloqueando bootkits y rootkits de bajo nivel.</li>
+<li><strong>Firewalls con Sandbox:</strong> Los FortiGate pueden enviar archivos ejecutables desconocidos a una sandbox en la nube (FortiSandbox) donde se ejecutan en un entorno aislado durante 72 horas para detectar comportamientos maliciosos antes de permitir su ingreso a la red.</li>
+</ul>
+
+<h3>10.3 Conectividad Ininterrumpida</h3>
+<ul>
+<li><strong>SD-WAN inteligente:</strong> Monitorea constantemente la calidad de cada enlace (latencia, jitter, pérdida de paquetes). Si el enlace de fibra principal de una estación de servicio degrada, el tráfico de POS y ERP se desvía automáticamente al 4G/5G en menos de 30 segundos, sin que el cajero tenga que intervenir.</li>
+<li><strong>VPN siempre activa (Always On VPN):</strong> Las laptops corporativas intentan constantemente establecer túnel cifrado hacia la sede central. Incluso en una cafetería pública, el tráfico corporativo viaja encapsulado y cifrado, mientras el tráfico personal (YouTube, redes sociales) sale directo por internet local (tunelado dividido).</li>
+<li><strong>Roaming WiFi sin interrupción:</strong> Un técnico puede caminar desde la oficina de la agencia, pasar por el showroom, entrar al taller y finalizar en el patio de repuestos manteniendo una llamada de Teams o una sesión de escritorio remoto sin desconexiones perceptibles.</li>
+</ul>
+
+<h3>10.4 Escalabilidad para Crecimiento Futuro</h3>
+<ul>
+<li><strong>Bahías de expansión libres:</strong> Los servidores R750 tienen 24 bahías de disco en total; la configuración propuesta usa 8, dejando 16 libres para duplicar capacidad sin apagar el sistema (hot-add).</li>
+<li><strong>Puertos SFP+ de 10GbE:</strong> Los switches core ya incluyen puertos de 10GbE. Cuando dentro de 3 años el tráfico de replicación de backups o video exija más ancho de banda, basta con instalar módulos ópticos SFP+ y cable de fibra, sin reemplazar el switch.</li>
+<li><strong>Licencias de virtualización por socket:</strong> VMware vSphere Standard se licencia por socket físico. Al comprar licencias para los 2 sockets de cada servidor R750, se tiene derecho a ejecutar VMs ilimitadas en esos hosts, pudiendo agregar más hosts al cluster ESXi sin cambiar la arquitectura de licenciamiento.</li>
+</ul>
+
+<h3>10.5 Eficiencia Energética y Sostenibilidad (Green IT)</h3>
+<ul>
+<li><strong>Certificaciones Energy Star y EPEAT Gold:</strong> Todos los equipos Dell/HP propuestos cumplen con estas certificaciones, garantizando bajo consumo en modo inactivo (sleep) y apagado.</li>
+<li><strong>Procesadores de bajo TDP:</strong> Las laptops ejecutivas utilizan procesadores U-series (15W TDP) que ofrecen autonomía de 10-12 horas reales, reduciendo la necesidad de cargadores portátiles y el consumo eléctrico en escritorios.</li>
+<li><strong>Impresoras con tecnología de fusión instantánea:</strong> Los modelos HP LaserJet Enterprise incorporan sensores de presencia que detectan cuando un usuario se acerca; la impresora sale de modo ultra-bajo consumo (<1W) a listo en menos de 8 segundos, sin el calentamiento prolongado de tecnologías láser antiguas.</li>
+<li><strong>PDU inteligentes (Power Distribution Unit):</strong> En los racks de sede central, las PDU miden consumo amperio por amperio de cada equipo conectado, generando reportes de eficiencia PUE (Power Usage Effectiveness) y alertando si un servidor comienza a consumir más energía de lo habitual (indicador temprano de falla de fuente o ventilador).</li>
+</ul>
+
+<!-- SECCION 11 -->
+<h2>11. Plan de Mantenimiento Preventivo y Correctivo</h2>
+<h3>11.1 Calendario de Mantenimiento Preventivo</h3>
+<p>El mantenimiento preventivo es la clave para evitar que pequeñas desviaciones operativas se conviertan en fallas catastróficas. Se establece un calendario riguroso con frecuencias mensual, trimestral, semestral y anual.</p>
+
+<h4>Mantenimiento Mensual</h4>
+<ul>
+<li>Revisión exhaustiva de logs de eventos (Event Viewer) en servidores Windows, logs de sistema en VMware ESXi, y logs de seguridad en firewalls FortiGate. Búsqueda de patrones anormales: múltiples intentos de login fallidos, errores de disco SMART, temperaturas elevadas, picos de latencia en red.</li>
+<li>Verificación del espacio libre en discos de servidores (mínimo 20% libre recomendado), salud del array RAID (estado de sincronización, presencia de discos en predicción de fallo), y espacio en repositorios de backup.</li>
+<li>Limpieza física de racks de servidores: aspirado de filtros de ventiladores frontales, limpieza de teclados y pantallas de consolas KVM, organización de cables sueltos que obstruyan flujo de aire.</li>
+<li>Revisión de niveles de consumibles de impresoras mediante software de gestión (HP Web Jetadmin o Canon imageWARE): tóner restante, kits de mantenimiento programados, contadores de páginas impresas por departamento.</li>
+<li>Análisis de rendimiento de red wireless: revisión de canales WiFi utilizados para evitar solapamiento con redes vecinas, identificación de APs con alta carga de clientes que requieran ajuste de potencia de señal.</li>
+</ul>
+
+<h4>Mantenimiento Trimestral</h4>
+<ul>
+<li>Actualización de firmware de firewalls, switches, access points y controladoras WiFi. Las actualizaciones se aplican primero en un entorno de prueba (laboratorio) o en una sucursal piloto, y tras 72 horas de estabilidad observada, se despliegan al resto de ubicaciones mediante políticas de actualización escalonada.</li>
+<li>Prueba de failover de sistemas de respaldo eléctrico: simulación de corte de energía pública para verificar que los UPS asuman la carga sin interrupción, que el generador arranque automáticamente en sede central (si aplica), y que los equipos críticos reciban notificación para iniciar apagado ordenado tras 15 minutos sin restablecimiento.</li>
+<li>Verificación de integridad de backups mediante restore test parcial: selección aleatoria de 3-5 archivos críticos (base de datos de nómina, estado financiero del mes anterior, contrato de proveedor) y restauración desde el backup más reciente para confirmar que los datos son legibles y utilizables.</li>
+<li>Limpieza profunda de estaciones de trabajo: remoción de polvo de disipadores de CPU y GPUs integradas, verificación de giro libre de ventiladores, reemplazo de pasta térmica en laptops de campo si las temperaturas de operación han subido >10°C respecto a baseline.</li>
+<li>Revisión de estado de licencias de software: antiviruses con suscripción por vencer en los próximos 90 días, licencias de Microsoft 365 por renovar, certificados SSL de VPN por expirar.</li>
+</ul>
+
+<h4>Mantenimiento Semestral</h4>
+<ul>
+<li>Auditoría de seguridad informática completa: escaneo de vulnerabilidades con herramientas profesionales (Nessus Professional, OpenVAS o Qualys) contra todos los equipos con IP de la red. Los hallazgos críticos (CVSS > 7.0) deben ser remediados dentro de los 15 días siguientes.</li>
+<li>Revisión de políticas de acceso y identidades: auditoría de cuentas de usuario en Active Directory (usuarios dados de baja que aún tienen cuenta activa, cuentas de servicio con contraseñas estáticas, permisos de archivo excesivos otorgados temporalmente y no revocados).</li>
+<li>Evaluación de capacidad y proyección de crecimiento: análisis de tendencias de uso de almacenamiento (¿al ritmo actual de crecimiento de datos, cuándo se llenará el NAS?), uso de RAM en servidores (¿es necesario agregar módulos?), y ancho de banda WAN (¿la fibra de 200 Mbps en oficinas regionales seguirá siendo suficiente en 18 meses?).</li>
+<li>Mantenimiento programado de impresoras multifunción: reemplazo proactivo de rodillos de alimentación de papel, kits de mantenimiento de fusor (en impresoras con >100,000 páginas acumuladas), limpieza de cristales de escaneo y calibración de color.</li>
+<li>Certificación de cableado de red: pruebas de continuidad, velocidad ( throughput real entre dos puntos con iperf3) y verificación de que las terminaciones RJ45 no se han oxidado o aflojado por vibración o humedad en zonas costeras.</li>
+</ul>
+
+<h4>Mantenimiento Anual</h4>
+<ul>
+<li>Revisión estratégica completa de la arquitectura de infraestructura: ¿ha cambiado el negocio de Casa Pellas en el último año (nuevas líneas de negocio, adquisiciones, cierres de ubicaciones)? ¿La arquitectura actual sigue siendo la óptima o requiere ajustes?</li>
+<li>Actualización de diagramas de red, documentación as-built, inventario físico de activos (auditoría de existencias: ¿están todos los equipos listados físicamente donde dicen estar? ¿hay equipos no registrados?).</li>
+<li>Capacitación anual del personal de TI interno de Casa Pellas en nuevas funcionalidades desplegadas durante el año (ej. si se habilitó SD-WAN, capacitación avanzada en troubleshooting de túneles; si se desplegó Intune, capacitación en perfiles de configuración iOS).</li>
+<li>Renovación de contratos de soporte y evaluación de proveedores: ¿el proveedor actual de soporte está cumpliendo los SLA? ¿Existen nuevos proveedores en el mercado nicaragüense con mejores condiciones?</li>
+</ul>
+
+<h3>11.2 Acuerdo de Nivel de Servicio (SLA) para Soporte Correctivo</h3>
+<p>Se propone establecer un contrato formal de soporte técnico con un proveedor local certificado (o con el departamento de TI interno de Casa Pellas si se fortalece con personal adicional), con los siguientes niveles de servicio contractualmente obligatorios y penalizables:</p>
+
+<table>
+<tr><th>Severidad</th><th>Definición del Incidente</th><th>Tiempo de Respuesta Inicial</th><th>Tiempo de Resolución Objetivo</th><th>Penalización por Incumplimiento</th></tr>
+<tr><td>Crítico (P1)</td><td>Paralización total de operaciones: caída de servidores centrales, falla de firewall principal, caída de red WAN en sede central, ransomware activo, falla eléctrica total sin UPS.</td><td>30 minutos (24x7)</td><td>4 horas</td><td>10% descuento en mensualidad de soporte por cada hora de exceso</td></tr>
+<tr><td>Alto (P2)</td><td>Falla de servicio importante que afecta un departamento o sucursal completa: caída de VPN corporativa, falla de correo electrónico, ERP inaccesible para >20 usuarios, caída de enlace WAN en oficina regional, falla de impresión departamental crítica (finanzas).</td><td>1 hora (horario laboral extendido 7am-8pm)</td><td>8 horas</td><td>5% descuento por cada 2 horas de exceso</td></tr>
+<tr><td>Medio (P3)</td><td>Falla de equipo individual o servicio no crítico: laptop dañada de un administrativo, impresora de grupo de trabajo fuera de servicio, monitor defectuoso, problema de software en una estación de trabajo, solicitud de reinstalación.</td><td>4 horas (horario laboral)</td><td>24 horas</td><td>Sin penalización monetaria, pero seguimiento en KPI de satisfacción</td></tr>
+<tr><td>Bajo (P4)</td><td>Solicitudes de mejora, configuraciones menores, capacitación de usuario, creación de cuentas de correo nuevas, reset de contraseñas, instalación de software autorizado adicional.</td><td>24 horas (horario laboral)</td><td>72 horas</td><td>N/A</td></tr>
+</table>
+
+<p><strong>Cobertura geográfica:</strong> Soporte presencial obligatorio en Managua y área metropolitana (Ciudad Sandino, Tipitapa, Masaya, Granada). Para ubicaciones fuera de Managua (León, Chinandega, Matagalpa, Estelí, Rivas), el soporte presencial debe estar disponible dentro de las 24 horas para incidentes P1 y P2, o mediante contrato con proveedores locales certificados (partners) que puedan actuar como manos locales bajo dirección remota del equipo central.</p>
+
+<p><strong>Mesa de ayuda (Help Desk):</strong> Se implementa un sistema de tickets electrónicos (ServiceNow, Zendesk, Freshservice o Jira Service Management) donde cualquier colaborador de Casa Pellas puede reportar un incidente por correo, portal web o app móvil. El sistema clasifica automáticamente la prioridad basándose en palabras clave, asigna al técnico de turno, envía notificaciones al solicitante, y mide tiempos de respuesta y resolución para reportes de gestión.</p>
+
+<p><strong>Inventario de repuestos críticos (spare parts):</strong> Casa Pellas debe mantener en su bodega central de Managua un inventario mínimo de repuestos para reducir tiempos de reparación: 2 fuentes de poder de laptop universales, 5 discos SSD NVMe de 256GB, 10 módulos de RAM DDR4 16GB, 20 cables de red CAT6 de 2 metros, 2 tóneres de emergencia por modelo de impresora crítica, 1 access point de repuesto, y 1 switch de acceso de repuesto. Este inventario representa una inversión de aproximadamente $3,500 pero reduce el tiempo de reparación de días a horas.</p>
+
+<!-- SECCION 12 -->
+<h2>12. Recomendaciones Técnicas y Estratégicas</h2>
+<h3>12.1 Fase 1 — Recomendaciones Inmediatas (Meses 1 a 3)</h3>
+<p>Estas acciones son no negociables y deben ejecutarse en el primer trimestre tras la aprobación del proyecto, dado que abordan los riesgos más críticos identificados en el diagnóstico:</p>
+
+<p><strong>1. Priorizar la renovación de servidores centrales y red backbone:</strong> Sin una base sólida de data center, los demás componentes (laptops, tablets, impresoras) no operarán eficientemente ni de forma segura. El riesgo de falla catastrófica de los servidores actuales es alto debido a su edad (>7 años) y al desgaste de componentes mecánicos (ventiladores, capacitores de fuente, discos HDD). La caída del servidor central paralizaría a toda la empresa. Esta debe ser la primera orden de compra, con lead time de 4-6 semanas por importación.</p>
+
+<p><strong>2. Implementar SD-WAN y conectividad 4G/5G de respaldo en todas las sucursales:</strong> La conectividad es el sistema circulatorio de Casa Pellas. Cada hora sin conexión en una estación de servicio representa pérdida directa e inmediata de ingresos por combustible no vendido, clientes desviados a competencia, e imposibilidad de validar tarjetas de crédito. El despliegue de routers SD-WAN con SIM 4G/5G integrada garantiza que, ante una avería de fibra, la estación siga operando. Esta es una inversión de bajo costo y alto retorno.</p>
+
+<p><strong>3. Estandarizar todo el parque en Windows 11 Pro y Microsoft 365:</strong> La homologación del sistema operativo reduce drásticamente los vectores de ataque (un solo sistema por parchear en lugar de Windows 7, 8.1 y 10 mezclados) y simplifica el soporte técnico (los técnicos conocen un único entorno). Windows 10 tiene soporte extendido hasta octubre de 2025; es imperativo migrar ahora. Microsoft 365 Business Premium incluye correo empresarial, almacenamiento en la nube (1TB por usuario), Teams para comunicación, y licencias de Windows 11 Enterprise.</p>
+
+<p><strong>4. Desplegar la plataforma MDM antes de entregar dispositivos móviles:</strong> Es exponencialmente más fácil y seguro inscribir un smartphone o tablet "desde cero" en Microsoft Intune o Apple Business Manager, aplicando perfiles corporativos antes de que el colaborador los use, que intentar retrospectivamente administrar equipos que ya contienen fotos personales, apps de terceros y cuentas de correo configuradas manualmente. El MDM debe estar operativo, probado y documentado antes de la compra masiva de celulares.</p>
+
+<h3>12.2 Fase 2 — Recomendaciones de Mediano Plazo (Meses 4 a 6)</h3>
+<p>Una vez estabilizada la infraestructura base, se ejecutan estas mejoras que optimizan costos y elevan la madurez de seguridad:</p>
+
+<p><strong>5. Migrar toda la impresión a modelo Pull Print (Impresión Segura):</strong> Esta iniciativa tiene un ROI inmediato. Al eliminar impresiones abandonadas (documentos que el usuario envió pero nunca recogió), se reduce el consumo de papel en 25-30% y de tóner en proporción similar. Además, protege información confidencial: un estado de resultados o una nómina no quedará expuesto en la bandeja de una impresora compartida. La implementación requiere un servidor de impresión centralizado (puede ser una VM) y licencias de software de gestión de colas (PaperCut MF o uniFLOW).</p>
+
+<p><strong>6. Implementar Single Sign-On (SSO) con Azure Active Directory:</strong> Actualmente, los colaboradores de Casa Pellas probablemente manejan múltiples contraseñas: una para la laptop, otra para el ERP, otra para el correo, otra para la VPN. Esto genera fatiga de contraseñas, post-its en monitores y riesgo de seguridad. Con Azure AD como proveedor de identidad central, el colaborador usa una sola credencial (biométrica + PIN) para acceder a la laptop, correo, ERP, VPN, WiFi corporativo y portal de nómina. Azure AD también habilita autenticación multifactor (MFA) para accesos desde fuera de la oficina.</p>
+
+<p><strong>7. Aprovechar la nueva red para desplegar videovigilancia IP moderna:</strong> Aunque el CCTV no está en el alcance presupuestario de esta propuesta, la infraestructura de red nueva (switches PoE, cableado CAT6A, VLANs dedicadas) debe ser diseñada considerando la futura adición de cámaras IP de alta resolución. Se recomienda reservar la VLAN 90 y los puertos PoE necesarios, y evaluar en 2027 la migración de sistemas analógicos a IP, aprovechando el almacenamiento NAS central para grabación de 30-90 días.</p>
+
+<p><strong>8. Automatizar backups con regla 3-2-1 y replicación a nube:</strong> La regla 3-2-1 establece: 3 copias de los datos (original + 2 backups), en 2 medios diferentes (disco + cinta/nube), y 1 copia off-site (fuera del sitio). Se propone Veeam Backup & Replication para VMs locales, con jobs automatizados cada 4 horas durante el día laboral, réplica diaria al NAS secundario, y réplica semanal a un bucket de almacenamiento en la nube (Azure Blob Storage Cool tier o AWS S3 Glacier Instant Retrieval). Los backups deben ser inmutables (immutable), protegidos contra borrado por ransomware mediante políticas de retención que ni siquiera el administrador pueda anular durante 30 días.</p>
+
+<h3>12.3 Fase 3 — Recomendaciones Estratégicas (Meses 7 a 12)</h3>
+<p>Estas iniciativas posicionan a Casa Pellas como una empresa digitalmente madura, habilitando capacidades competitivas diferenciadoras:</p>
+
+<p><strong>9. Evaluación de arquitectura híbrida y migración selectiva a nube pública:</strong> No todos los sistemas deben migrarse a la nube. Se recomienda evaluar una estrategia híbrida donde: (a) sistemas críticos de baja latencia (ERP, bases de datos SQL de inventarios, control de dispensación de combustible) permanezcan on-premise por rendimiento; (b) sistemas colaborativos (correo, Teams, SharePoint, intranet) operen en Microsoft 365; (c) sistemas de desarrollo, pruebas y reporting no críticos migren a Azure Virtual Machines o AWS EC2, pagando solo por el tiempo de uso (escalabilidad elástica).</p>
+
+<p><strong>10. Business Intelligence y Dashboards Ejecutivos:</strong> Con la infraestructura moderna desplegada, los datos fluyen rápidamente y de forma estructurada. Se recomienda licenciar Power BI Pro para 20 usuarios clave (directores y gerentes), creando dashboards en tiempo real de: ventas por estación de servicio y hora del día, niveles de inventario de lubricantes con alertas de reorden, eficiencia de técnicos de taller (órdenes completadas por día), y cumplimiento de mantenimiento preventivo de flotas de vehículos de clientes corporativos.</p>
+
+<p><strong>11. Internet de las Cosas (IoT) en estaciones de servicio:</strong> Instalar sensores de nivel de tanques de combustible y lubricantes conectados a la red IoT (VLAN 90) mediante gateways industriales. Estos sensores reportan en tiempo real al centro de distribución cuándo un tanque está al 30% de capacidad, permitiendo programar rutas de reabastecimiento optimizadas por geolocalización, en lugar de visitas periódicas fijas que pueden ser innecesarias o tardías.</p>
+
+<p><strong>12. Ciberseguridad avanzada: SOC externo o MDR interno:</strong> A medida que la infraestructura se moderniza, también aumenta la sofisticación de los atacantes. Se recomienda contratar un SOC (Security Operations Center) administrado externo (MDR — Managed Detection and Response) que monitoree 24x7 los logs de firewall, endpoints y servidores, buscando indicadores de compromiso (IoC) y respondiendo a incidentes en minutos, no en días. Alternativamente, si el presupuesto lo permite, implementar Microsoft Defender for Endpoint + Microsoft Sentinel para un SIEM/SOC interno.</p>
+
+<p><strong>13. Programa de capacitación continua del personal de TI:</strong> Destinar el 5% del presupuesto anual de tecnología a certificaciones y entrenamiento del equipo interno de Casa Pellas (VMware VCP, Cisco CCNA, Microsoft Azure Administrator, Fortinet NSE). Un equipo interno capacitado reduce la dependencia de consultorías externas para tareas de administración diaria, mejora los tiempos de resolución y eleva la retención de talento tecnológico.</p>
+
+<p><strong>14. Programa Green IT y responsabilidad social:</strong> Establecer una política formal de reciclaje de residuos electrónicos (e-waste) con un proveedor certificado en Nicaragua que garantice la destrucción segura de datos y la separación de materiales reciclables (cobre, aluminio, plásticos). Los equipos en buen estado (laptops y monitores con más de 3 años pero funcionales) pueden ser donados a escuelas públicas o centros de alfabetización digital después de un proceso formal de sanitización de datos (sobrescritura DoD 5220.22-M) y reinstalación de sistema operativo libre. Esto genera valor social y deducciones fiscales potenciales.</p>
+
+<!-- SECCION 13 -->
+<h2>13. Plan de Implementación y Cronograma Detallado</h2>
+<p>La implementación se ejecuta en cinco fases secuenciales con duración total estimada de 26 semanas (6 meses). Cada fase incluye hitos de entrega, criterios de aceptación y puntos de go/no-go para la transición a la siguiente fase.</p>
+
+<h3>Fase 1: Preparación, Adquisición y Diseño Detallado (Semanas 1-4)</h3>
+<ul>
+<li><strong>Semana 1:</strong> Aprobación formal del presupuesto por parte de la Dirección General y Junta Directiva de Casa Pellas. Firma de contratos de compra con proveedores de hardware (Dell/HP, Fortinet, Cisco/Ubiquiti) y proveedores de conectividad (Claro/Tigo). Emisión de órdenes de compra con anticipos establecidos.</li>
+<li><strong>Semana 2:</strong> Auditoría detallada de infraestructura actual. Inventario físico completo de todos los activos de TI (equipos, impresoras, routers, cables, UPS). Levantamiento fotográfico de salas de servidores, racks y puntos de red. Entrevistas finales con usuarios clave por departamento.</li>
+<li><strong>Semana 3:</strong> Diseño final de ingeniería de red: diagramas de topología física y lógica aprobados, plan de direccionamiento IP (esquema 10.x.x.x/8 segmentado por región), lista de materiales de cableado estructurado, y plan de migración de datos (qué servidores y datos se migran primero, secuencia de cutover).</li>
+<li><strong>Semana 4:</strong> Recepción de equipos de fácil disponibilidad (laptops administrativas, mini PCs, access points, firewalls de sucursal). Pedido de servidores R750 y T350 (lead time de 4-6 semanas por importación desde Estados Unidos). Preparación de sala de servidores: limpieza profunda, instalación de rack nuevo, acondicionamiento eléctrico (tomas dedicadas 220V para UPS), y evaluación de aire acondicionado existente.</li>
+</ul>
+
+<h3>Fase 2: Infraestructura Central y Data Center (Semanas 5-8)</h3>
+<ul>
+<li><strong>Semana 5:</strong> Instalación física de rack 42U, PDU inteligentes, organizadores de cableado vertical, y cableado estructurado CAT6A entre rack y puntos de red de sede central. Instalación de UPS trifásico y prueba de carga con banco de resistencias.</li>
+<li><strong>Semana 6:</strong> Despliegue de servidores R750, configuración de RAID, instalación de VMware vSphere, configuración de red de management (iDRAC), y creación del cluster de alta disponibilidad (vSphere HA). Instalación del NAS Synology, configuración de RAID 6, creación de volúmenes SMB/iSCSI, y política de snapshots.</li>
+<li><strong>Semana 7:</strong> Configuración de firewall FortiGate 100F en cluster HA, definición de políticas de seguridad perimetral, configuración de túneles VPN site-to-site (aunque las sucursales aún no tienen sus firewalls, se preparan los túneles). Configuración de switch core Cisco C9300: VLANs, routing inter-VLAN, OSPF, PoE, port security.</li>
+<li><strong>Semana 8:</strong> Migración controlada de máquinas virtuales legacy desde servidores antiguos hacia nuevo cluster. Pruebas de estrés: simulación de carga con 100 usuarios concurrentes accediendo a ERP, archivos y correo. Prueba de failover: apagado simulado de un servidor R750 para verificar que VMs reinician en el segundo nodo en <5 minutos. Prueba de restauración de backup desde NAS.</li>
+</ul>
+
+<h3>Fase 3: Conectividad WAN y Sucursales Piloto (Semanas 9-14)</h3>
+<ul>
+<li><strong>Semana 9:</strong> Coordinación con ISP (Claro/Tigo) para instalación de fibra en 5 sucursales piloto seleccionadas (se recomienda: 1 oficina regional, 1 estación de servicio urbana, 1 estación rural, 1 agencia de vehículos, 1 punto express). Instalación de routers SD-WAN FortiGate 40F y configuración de túneles automáticos hacia sede central.</li>
+<li><strong>Semana 10:</strong> Despliegue de WiFi empresarial en pilotos: instalación de access points, configuración de SSIDs (CasaPellas_Corp, CasaPellas_Invitados), portal cautivo, y autenticación RADIUS contra Active Directory. Pruebas de cobertura y roaming con herramientas WiFi Analyzer.</li>
+<li><strong>Semana 11:</strong> Migración completa de 2 oficinas regionales (ej. León y Masaya) a la nueva infraestructura: reemplazo de routers residenciales, conexión de PCs a nuevo switch, impresoras a nueva VLAN, y capacitación de 2 horas a usuarios locales sobre nuevo WiFi corporativo y autenticación.</li>
+<li><strong>Semana 12:</strong> Monitoreo intensivo de pilotos: revisión diaria de logs de firewall, calidad de túneles VPN (latencia, jitter), satisfacción de usuarios mediante encuesta corta (1-5 estrellas), y métricas de velocidad de internet (speedtest programado cada hora).</li>
+<li><strong>Semana 13:</strong> Ajustes y lecciones aprendidas: si se detectó que un modelo de access point no cubre el patio de una estación, se ajusta la ubicación o se agrega un AP exterior. Si la fibra de una zona rural es inestable, se refuerza el perfil de failover 4G.</li>
+<li><strong>Semana 14:</strong> Documentación de la fase piloto: "playbook" de implementación estandarizado por tipo de ubicación (oficina regional, estación urbana, estación rural, agencia). Este playbook será la biblia para el despliegue masivo.</li>
+</ul>
+
+<h3>Fase 4: Despliegue Masivo Nacional (Semanas 15-22)</h3>
+<ul>
+<li><strong>Semanas 15-17:</strong> Rollout a estaciones de servicio restantes y agencias de vehículos. Se organizan brigadas de 2 técnicos que atienden 2-3 ubicaciones por semana, siguiendo rutas geográficas optimizadas (ej. ruta norte: Estelí, Matagalpa, Jinotega; ruta sur: Granada, Rivas, San Juan del Sur; ruta occidental: León, Chinandega, Corinto). Cada visita incluye: instalación de router SD-WAN, access point, mini PC POS, impresora POS, UPS, y prueba de conectividad VPN.</li>
+<li><strong>Semanas 18-19:</strong> Entrega masiva de laptops, tablets y celulares por departamento y perfil. Se organizan sesiones de entrega de 1 hora por grupo de 10-15 personas, donde se entrega el equipo preconfigurado, se explica el uso de Windows Hello, se registra la huella dactilar, y se firma acta de responsabilidad. Los equipos antiguos son recolectados, sanitizados y almacenados para disposición final.</li>
+<li><strong>Semanas 20-21:</strong> Instalación de impresoras multifunción departamentales y de grupo de trabajo. Configuración de impresión segura (Pull Print) en sede central y oficinas regionales. Capacitación de 30 minutos a usuarios clave (secretarias, asistentes) sobre escaneo a correo y escaneo a carpeta de red.</li>
+<li><strong>Semana 22:</strong> Capacitación básica de usuarios finales: "Cómo conectarte al WiFi corporativo", "Cómo usar la impresión segura", "Qué hacer si olvidas tu PIN", "Cómo reportar una falla al Help Desk". Material impreso y videos cortos (3-5 minutos) alojados en intranet.</li>
+</ul>
+
+<h3>Fase 5: Optimización, Documentación y Cierre (Semanas 23-26)</h3>
+<ul>
+<li><strong>Semana 23:</strong> Ajustes finales de rendimiento: análisis de logs de uso de red, identificación de cuellos de botella, ajuste de QoS para priorizar tráfico de POS y VoIP (si se implementa telefonía IP posteriormente).</li>
+<li><strong>Semana 24:</strong> Documentación as-built final: diagramas de red actualizados con IPs reales, nombres de equipos, ubicaciones físicas de cada access point, contraseñas de administrador almacenadas en cofre digital (password manager corporativo como 1Password o Bitwarden), y manuales de operación para cada sistema.</li>
+<li><strong>Semana 25:</strong> Transferencia de conocimiento al equipo interno de TI de Casa Pellas: sesiones de 4 horas diarias durante 3 días donde el implementador externo o el arquitecto de proyecto entrena al equipo local en administración de VMware, FortiGate, switches Cisco, Intune, y Veeam. Se entrega acceso administrativo completo.</li>
+<li><strong>Semana 26:</strong> Cierre administrativo: activación formal de garantías extendidas con fabricantes (Dell ProSupport, HP Care Pack, Fortinet FortiCare), firma de actas de entrega-aceptación por ubicación, pago de saldos a proveedores, y celebración de reunión de cierre con directivos para presentar métricas de éxito (disponibilidad de red, velocidad promedio, satisfacción de usuarios).</li>
+</ul>
+
+<!-- SECCION 14 -->
+<h2>14. Análisis de Riesgos, Mitigación y Contingencias</h2>
+<p>Todo proyecto tecnológico de esta magnitud enfrenta riesgos inherentes. La siguiente matriz identifica los riesgos principales, su probabilidad de ocurrencia, su impacto potencial sobre el negocio, y las estrategias de mitigación y planes de contingencia establecidos.</p>
+
+<table>
+<tr><th>Riesgo</th><th>Probabilidad</th><th>Impacto</th><th>Estrategia de Mitigación</th><th>Plan de Contingencia</th></tr>
+<tr><td>Retraso en entrega de equipos por importación o aduanas</td><td>Media (40%)</td><td>Alto</td><td>Pedido anticipado con 8 semanas de margen; identificación de proveedores locales con stock de seguridad (ej. laptops estándar); uso de freight forwarding con tracking continuo.</td><td>Si los servidores se retrasan >2 semanas, se adquiere temporalmente servidores en la nube (Azure VMs) para mantener operación mientras llega el hardware físico.</td></tr>
+<tr><td>Resistencia al cambio por parte de usuarios finales</td><td>Alta (70%)</td><td>Medio</td><td>Comunicación previa clara desde dirección general; designación de "champions digitales" por departamento (1 persona entrenada profundamente que ayuda a sus compañeros); entrega por fases, no "big bang".</td><td>Si un departamento rechaza activamente el cambio, se mantiene un equipo legacy como contingencia por 30 días mientras se realiza coaching individual.</td></tr>
+<tr><td>Falla durante migración de datos críticos</td><td>Baja (15%)</td><td>Crítico</td><td>Backup completo verificado antes de iniciar cualquier migración; uso de herramientas de replicación en caliente (Veeam Quick Migration); migración en horario nocturno de fin de semana.</td><td>Rollback plan documentado y probado: si la migración falla, se revierte a servidores antiguos en menos de 2 horas mediante restauración de snapshot.</td></tr>
+<tr><td>Incompatibilidad de software legacy con Windows 11</td><td>Media (35%)</td><td>Medio</td><td>Pruebas de compatibilidad en fase piloto usando máquinas virtuales con Windows 11; contacto con proveedores de software legacy para parches o versiones compatibles.</td><td>Mantener 2-3 equipos con Windows 10 Pro extendido como "máquinas de compatibilidad" para ejecutar aplicaciones legacy mientras se busca reemplazo o actualización del software.</td></tr>
+<tr><td>Interrupción de servicio de ISP durante cutover de red</td><td>Baja (20%)</td><td>Alto</td><td>Programar todos los cambios de red (cambio de router, configuración de VLANs) en horario nocturno (10pm-5am); mantener conectividad 4G/5G activa como respaldo antes de tocar fibra.</td><td>Si se pierde fibra durante el cambio y el 4G no asume automáticamente, se tiene un técnico de ISP en sitio (pre-coordinado) para reversión inmediata de cambios en 30 minutos.</td></tr>
+<tr><td>Sobrepaso de presupuesto por imprevistos o cambios de alcance</td><td>Media (45%)</td><td>Medio</td><td>Reserva de contingencia del 10% sobre el total del proyecto; priorización estricta de componentes críticos vs. deseables; aprobación por escrito de cualquier cambio de alcance (change order).</td><td>Si se agota la contingencia, se postergan componentes no críticos (ej. escáneres de alta velocidad, tablets para gerentes) a una Fase 2 con presupuesto separado, sin afectar la base del proyecto.</td></tr>
+<tr><td>Fuga de información durante transición de equipos antiguos</td><td>Baja (25%)</td><td>Alto</td><td>Sanitización de todos los discos de equipos retirados mediante software de sobrescritura (Blancco, DBAN) certificado; destrucción física de discos que fallaron (shredding) por empresa certificada.</td><td>Si un equipo retirado se extravía antes de sanitización, se ejecuta borrado remoto vía MDM (para laptops con Intune) y se registra como incidente de seguridad con notificación a dirección.</td></tr>
+<tr><td>Escasez de mano de obra técnica calificada en Nicaragua para implementación</td><td>Media (40%)</td><td>Medio</td><td>Contrato con empresa implementadora regional (Centroamérica) con experiencia en Fortinet, VMware y Cisco; traída de técnicos certificados de Costa Rica o El Salvador si no hay disponibilidad local.</td><td>Implementación híbrida remota: ingenieros senior apoyan remotamente desde Costa Rica/EE.UU. mientras técnicos locales nicaragüenses ejecutan la parte física bajo supervisión remota.</td></tr>
+</table>
+
+<!-- SECCION 15 -->
+<h2>15. Presupuesto Detallado (Córdobas y Dólares)</h2>
+<p><strong>Nota metodológica:</strong> Todas las cifras han sido estimadas con base en cotizaciones de mercado de distribuidores autorizados en Centroamérica (Intcomex, Copesa, Alnube) y precios de referencia de fabricantes (Dell, HP, Cisco, Fortinet) actualizados a mayo de 2026. El tipo de cambio de referencia utilizado para conversión es <strong>1.00 USD = 36.50 NIO (Córdobas Nicaragüenses)</strong>. Este tipo de cambio debe ser ajustado al tipo de cambio bancario de venta del día de la emisión de la orden de compra definitiva. Los precios no incluyen IVA (si aplica para importación) ni aranceles aduaneros, los cuales deben verificarse con agente aduanal antes de la compra.</p>
+
+<h3>15.1 Hardware — Servidores, Storage e Infraestructura Física de Data Center</h3>
+<table>
+<tr><th>Item</th><th>Cant.</th><th>Precio Unit. USD</th><th>Subtotal USD</th><th>Subtotal NIO</th></tr>
+<tr><td>Servidor Dell PowerEdge R750 (Data Center, config completa)</td><td>2</td><td>$18,500.00</td><td>$37,000.00</td><td>1,350,500.00</td></tr>
+<tr><td>Servidor Dell PowerEdge T350 (Sucursal crítica)</td><td>3</td><td>$6,200.00</td><td>$18,600.00</td><td>678,900.00</td></tr>
+<tr><td>Storage NAS Synology RS1221+ con 8x HDD 4TB Enterprise + 2x SSD 960GB cache</td><td>2</td><td>$3,800.00</td><td>$7,600.00</td><td>277,400.00</td></tr>
+<tr><td>UPS APC Smart-UPS SRT 6000VA (Sede central, rack 4U)</td><td>1</td><td>$5,500.00</td><td>$5,500.00</td><td>200,750.00</td></tr>
+<tr><td>UPS APC Smart-UPS SRT 3000VA (Oficinas regionales)</td><td>7</td><td>$2,100.00</td><td>$14,700.00</td><td>536,550.00</td></tr>
+<tr><td>UPS APC Smart-UPS 1500VA LCD (Estaciones y puntos de venta)</td><td>25</td><td>$450.00</td><td>$11,250.00</td><td>410,625.00</td></tr>
+<tr><td>Rack 42U estándar 19" con PDU inteligente, organizadores y bandejas</td><td>2</td><td>$1,800.00</td><td>$3,600.00</td><td>131,400.00</td></tr>
+<tr><td>Rack 12U compacto (sucursales pequeñas)</td><td>10</td><td>$650.00</td><td>$6,500.00</td><td>237,250.00</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Servidores e Infraestructura Física</strong></td><td><strong>$104,750.00</strong></td><td><strong>3,823,375.00</strong></td></tr>
+</table>
+
+<h3>15.2 Hardware — Equipos de Usuario Final</h3>
+<table>
+<tr><th>Item</th><th>Cant.</th><th>Precio Unit. USD</th><th>Subtotal USD</th><th>Subtotal NIO</th></tr>
+<tr><td>Laptop Ejecutiva Dell Latitude 7430 / HP EliteBook 840 G9 (i7, 16GB, 512GB SSD, Win11Pro)</td><td>15</td><td>$1,450.00</td><td>$21,750.00</td><td>793,875.00</td></tr>
+<tr><td>Laptop Administrativa Dell Latitude 5430 / HP ProBook 440 G9 (i5, 16GB, 256GB SSD, Win11Pro)</td><td>35</td><td>$980.00</td><td>$34,300.00</td><td>1,251,950.00</td></tr>
+<tr><td>Laptop Campo/Técnico Dell Latitude 5430 ruggedizada (i5, 16GB, 256GB, LTE, Win11Pro, ADP)</td><td>20</td><td>$1,150.00</td><td>$23,000.00</td><td>839,500.00</td></tr>
+<tr><td>Mini PC POS Dell OptiPlex 3000 Micro / HP Elite Mini 800 G9 (i5, 16GB, 256GB, Win11Pro)</td><td>25</td><td>$720.00</td><td>$18,000.00</td><td>657,000.00</td></tr>
+<tr><td>Monitor LED 24" Full HD (acompañamiento para mini PCs y docks)</td><td>30</td><td>$180.00</td><td>$5,400.00</td><td>197,100.00</td></tr>
+<tr><td>Docking Station USB-C universal (DisplayPort, USB-A, Ethernet, carga 90W)</td><td>40</td><td>$140.00</td><td>$5,600.00</td><td>204,400.00</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Equipos de Usuario Final</strong></td><td><strong>$108,050.00</strong></td><td><strong>3,943,825.00</strong></td></tr>
+</table>
+
+<h3>15.3 Dispositivos Móviles</h3>
+<table>
+<tr><th>Item</th><th>Cant.</th><th>Precio Unit. USD</th><th>Subtotal USD</th><th>Subtotal NIO</th></tr>
+<tr><td>Smartphone iPhone 15 Pro 256GB 5G (Directivos y Gerentes Generales)</td><td>10</td><td>$1,100.00</td><td>$11,000.00</td><td>401,500.00</td></tr>
+<tr><td>Smartphone iPhone 15 128GB 5G / Samsung Galaxy A55 5G (Supervisores y Jefes)</td><td>25</td><td>$830.00</td><td>$20,750.00</td><td>757,375.00</td></tr>
+<tr><td>Smartphone Samsung Galaxy A35 5G 128GB IP67 (Fuerza de Ventas y Delivery)</td><td>30</td><td>$320.00</td><td>$9,600.00</td><td>350,400.00</td></tr>
+<tr><td>Tablet Microsoft Surface Pro 9 LTE / iPad Pro 11" M2 256GB (Fuerza de Ventas)</td><td>12</td><td>$1,400.00</td><td>$16,800.00</td><td>613,200.00</td></tr>
+<tr><td>Tablet Samsung Galaxy Tab S9+ / iPad Air M1 128GB (Gerentes de Campo)</td><td>8</td><td>$900.00</td><td>$7,200.00</td><td>262,800.00</td></tr>
+<tr><td>Fundas protectoras rugged + vidrio templado 9H (todos los móviles y tablets)</td><td>85</td><td>$25.00</td><td>$2,125.00</td><td>77,562.50</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Dispositivos Móviles</strong></td><td><strong>$67,475.00</strong></td><td><strong>2,462,837.50</strong></td></tr>
+</table>
+
+<h3>15.4 Impresoras, Escáneres y Gestión Documental</h3>
+<table>
+<tr><th>Item</th><th>Cant.</th><th>Precio Unit. USD</th><th>Subtotal USD</th><th>Subtotal NIO</th></tr>
+<tr><td>MFP Departamental HP LaserJet Enterprise M634dn / Canon C3525i (61ppm, dúplex, escaneo, cifrado)</td><td>8</td><td>$3,200.00</td><td>$25,600.00</td><td>934,400.00</td></tr>
+<tr><td>MFP Grupo de Trabajo HP LaserJet Pro M428fdw / Brother MFC-L6900DW (40ppm, ADF, WiFi)</td><td>15</td><td>$850.00</td><td>$12,750.00</td><td>465,375.00</td></tr>
+<tr><td>Impresora POS/Recepción HP LaserJet Pro M203dw / Canon LBP6230dw (30ppm, dúplex, WiFi)</td><td>20</td><td>$280.00</td><td>$5,600.00</td><td>204,400.00</td></tr>
+<tr><td>Impresora de Etiquetas Industrial Zebra ZD421 / TSC TE210 (104mm, 203dpi, USB/Eth/BT)</td><td>12</td><td>$420.00</td><td>$5,040.00</td><td>183,960.00</td></tr>
+<tr><td>Escáner Documental de Alta Velocidad Fujitsu fi-7160 / Canon DR-C230 (60ppm/120ipm, ADF 80 hojas, OCR)</td><td>5</td><td>$1,100.00</td><td>$5,500.00</td><td>200,750.00</td></tr>
+<tr><td>Sistema Pull Print / Secure Print (licencias de software PaperCut MF o uniFLOW, servidor de colas)</td><td>1</td><td>$4,500.00</td><td>$4,500.00</td><td>164,250.00</td></tr>
+<tr><td>Consumibles iniciales (tóneres de alto rendimiento, etiquetas, tambores de arranque)</td><td>Lote</td><td>$8,000.00</td><td>$8,000.00</td><td>292,000.00</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Impresoras y Gestión Documental</strong></td><td><strong>$71,990.00</strong></td><td><strong>2,627,635.00</strong></td></tr>
+</table>
+
+<h3>15.5 Red, Conectividad y Cableado Estructurado</h3>
+<table>
+<tr><th>Item</th><th>Cant.</th><th>Precio Unit. USD</th><th>Subtotal USD</th><th>Subtotal NIO</th></tr>
+<tr><td>Firewall NGFW Fortinet FortiGate 100F (par en cluster HA para sede central)</td><td>2</td><td>$4,200.00</td><td>$8,400.00</td><td>306,600.00</td></tr>
+<tr><td>Firewall SD-WAN Fortinet FortiGate 40F con 4G/LTE integrado (sucursales)</td><td>32</td><td>$680.00</td><td>$21,760.00</td><td>794,240.00</td></tr>
+<tr><td>Switch Core Cisco Catalyst 9300-24P / Aruba CX 6300 (24x 1GbE PoE+ + 4x 10GbE SFP+)</td><td>2</td><td>$4,500.00</td><td>$9,000.00</td><td>328,500.00</td></tr>
+<tr><td>Switch Acceso 24 puertos PoE+ administrable (Cisco C9200 / Ubiquiti Pro 24 PoE)</td><td>35</td><td>$1,200.00</td><td>$42,000.00</td><td>1,533,000.00</td></tr>
+<tr><td>Access Point WiFi 6E tri-banda (Cisco Catalyst 9136 / Aruba AP-655) para sede central</td><td>6</td><td>$850.00</td><td>$5,100.00</td><td>186,150.00</td></tr>
+<tr><td>Access Point WiFi 6 interior (Cisco 9117 / Ubiquiti U6-Pro) para sucursales</td><td>45</td><td>$420.00</td><td>$18,900.00</td><td>689,850.00</td></tr>
+<tr><td>Access Point WiFi 6 exterior resistente a intemperie (Cisco 9124 / Ubiquiti U6-Mesh) para patios</td><td>12</td><td>$580.00</td><td>$6,960.00</td><td>254,040.00</td></tr>
+<tr><td>Controladora WiFi en la nube (licencias Meraki / UniFi Cloud / Aruba Central por 3 años)</td><td>1</td><td>$3,000.00</td><td>$3,000.00</td><td>109,500.00</td></tr>
+<tr><td>Cableado estructurado CAT6A + fibra óptica OM4 + canaletas + terminaciones (obra completa sede + 34 ubicaciones)</td><td>Lote</td><td>$22,000.00</td><td>$22,000.00</td><td>803,000.00</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Red y Conectividad</strong></td><td><strong>$137,120.00</strong></td><td><strong>5,004,880.00</strong></td></tr>
+</table>
+
+<h3>15.6 Internet y Telecomunicaciones — Gasto Anual Recurrente</h3>
+<table>
+<tr><th>Servicio</th><th>Cant.</th><th>Mensual USD</th><th>Anual USD</th><th>Anual NIO</th></tr>
+<tr><td>Fibra dedicada simétrica 500 Mbps con IP fija y SLA 99.9% (Sede Central)</td><td>1</td><td>$450.00</td><td>$5,400.00</td><td>197,100.00</td></tr>
+<tr><td>Fibra dedicada simétrica 200 Mbps con IP fija (Oficinas Regionales x7)</td><td>7</td><td>$180.00</td><td>$15,120.00</td><td>551,880.00</td></tr>
+<tr><td>Internet empresarial 100 Mbps / 4G ilimitado (Estaciones de Servicio y Puntos x25)</td><td>25</td><td>$95.00</td><td>$28,500.00</td><td>1,040,250.00</td></tr>
+<tr><td>Plan celular Premium Ilimitado + Roaming Centroamérica (Directores x10)</td><td>10</td><td>$65.00</td><td>$7,800.00</td><td>284,700.00</td></tr>
+<tr><td>Plan celular Negocios 50GB + llamadas ilimitadas (Supervisores x25)</td><td>25</td><td>$35.00</td><td>$10,500.00</td><td>383,250.00</td></tr>
+<tr><td>Plan celular Negocios 30GB + llamadas ilimitadas (Fuerza de Ventas x30)</td><td>30</td><td>$22.00</td><td>$7,920.00</td><td>289,080.00</td></tr>
+<tr><td>Plan datos compartido 10GB (Tablets e IoT x20)</td><td>20</td><td>$15.00</td><td>$3,600.00</td><td>131,400.00</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Telecomunicaciones Anual</strong></td><td><strong>$78,840.00</strong></td><td><strong>2,877,660.00</strong></td></tr>
+</table>
+
+<h3>15.7 Software, Licencias y Seguridad — Gasto Anual Recurrente</h3>
+<table>
+<tr><th>Item</th><th>Cantidad / Alcance</th><th>Unitario Anual USD</th><th>Subtotal USD</th><th>Subtotal NIO</th></tr>
+<tr><td>Microsoft 365 Business Premium (correo, Teams, 1TB OneDrive, Office apps, Intune, Azure AD P1)</td><td>120 usuarios</td><td>$264.00</td><td>$31,680.00</td><td>1,156,320.00</td></tr>
+<tr><td>Licencias Windows 11 Pro (incluidas en laptops nuevas, sin costo adicional este año)</td><td>Incluido</td><td>$0.00</td><td>$0.00</td><td>0.00</td></tr>
+<tr><td>VMware vSphere 8 Standard + Veeam Backup & Replication Standard (soporte 1 año)</td><td>6 sockets (3 servidores x 2 CPUs)</td><td>$8,500.00</td><td>$8,500.00</td><td>310,250.00</td></tr>
+<tr><td>Endpoint Detection and Response EDR (CrowdStrike Falcon Pro o SentinelOne Singularity)</td><td>150 endpoints (laptops, servidores, mini PCs)</td><td>$45.00</td><td>$6,750.00</td><td>246,375.00</td></tr>
+<tr><td>Mobile Device Management MDM (Microsoft Intune / VMware Workspace ONE)</td><td>100 dispositivos móviles</td><td>$96.00</td><td>$9,600.00</td><td>350,400.00</td></tr>
+<tr><td>Licencias de seguridad FortiGuard (IPS, AV, Web Filter, sandboxing para firewalls)</td><td>34 firewalls (2 sede + 32 sucursales)</td><td>$350.00</td><td>$11,900.00</td><td>434,350.00</td></tr>
+<tr><td>VPN SSL para 100 usuarios concurrentes (licencias adicionales FortiClient)</td><td>100 túneles</td><td>$12.00</td><td>$1,200.00</td><td>43,800.00</td></tr>
+<tr class="resumen"><td colspan="3"><strong>Subtotal Software y Seguridad Anual</strong></td><td><strong>$69,630.00</strong></td><td><strong>2,541,495.00</strong></td></tr>
+</table>
+
+<h3>15.8 Mantenimiento, Soporte Técnico y Servicios — Gasto Anual Recurrente</h3>
+<table>
+<tr><th>Servicio</th><th>Descripción</th><th>Anual USD</th><th>Anual NIO</th></tr>
+<tr><td>Soporte técnico 24x7 con mesa de ayuda (help desk) y visitas onsite</td><td>Contrato con empresa de soporte local o fortalecimiento de equipo interno. Incluye atención de tickets, garantías de hardware, reemplazo de repuestos, horas de ingeniería.</td><td>$18,000.00</td><td>657,000.00</td></tr>
+<tr><td>Mantenimiento preventivo y correctivo de impresoras (contrato por página)</td><td>Cobertura de todas las impresoras multifunción departamentales y de grupo. Incluye tóner, tambores, rodillos, kits de mantenimiento y reparaciones. Costo por página variable según volumen real.</td><td>$6,500.00</td><td>237,250.00</td></tr>
+<tr><td>Mantenimiento de UPS y generador de respaldo</td><td>Visitas trimestrales para prueba de baterías, reemplazo de baterías agotadas (cada 3-4 años), servicio al generador diésel (cambio de aceite, filtros, arranque de prueba).</td><td>$3,200.00</td><td>116,800.00</td></tr>
+<tr><td>Servicio de climatización y limpieza de data center</td><td>Mantenimiento de aire acondicionado de precisión (limpieza de filtros, recarga de refrigerante si aplica), limpieza profesional de sala de servidores, y monitoreo ambiental.</td><td>$2,400.00</td><td>87,600.00</td></tr>
+<tr class="resumen"><td colspan="2"><strong>Subtotal Mantenimiento y Soporte Anual</strong></td><td><strong>$30,100.00</strong></td><td><strong>1,098,650.00</strong></td></tr>
+</table>
+
+<h3>15.9 Resumen Ejecutivo Financiero y Análisis de Retorno de Inversión</h3>
+<table>
+<tr><th>Categoría de Inversión</th><th>Inversión Inicial USD</th><th>Inversión Inicial NIO</th><th>Gasto Anual Recurrente USD</th><th>Gasto Anual Recurrente NIO</th></tr>
+<tr><td>Servidores, Storage, UPS, Racks e Infraestructura Física</td><td>$104,750.00</td><td>3,823,375.00</td><td>$5,600.00</td><td>204,400.00</td></tr>
+<tr><td>Equipos de Usuario Final (Laptops, Mini PCs, Monitores, Docks)</td><td>$108,050.00</td><td>3,943,825.00</td><td>$0.00</td><td>0.00</td></tr>
+<tr><td>Dispositivos Móviles (Smartphones y Tablets Corporativos)</td><td>$67,475.00</td><td>2,462,837.50</td><td>$0.00</td><td>0.00</td></tr>
+<tr><td>Impresoras, Escáneres y Sistema Pull Print</td><td>$71,990.00</td><td>2,627,635.00</td><td>$14,500.00</td><td>529,250.00</td></tr>
+<tr><td>Red, Firewalls, Switches, Access Points y Cableado</td><td>$137,120.00</td><td>5,004,880.00</td><td>$0.00</td><td>0.00</td></tr>
+<tr><td>Internet, Fibra Dedicada y Planes Celulares Corporativos</td><td>$0.00</td><td>0.00</td><td>$78,840.00</td><td>2,877,660.00</td></tr>
+<tr><td>Software, Licencias Cloud y Seguridad Cibernética</td><td>$0.00</td><td>0.00</td><td>$69,630.00</td><td>2,541,495.00</td></tr>
+<tr><td>Mantenimiento Preventivo, Correctivo y Soporte Técnico</td><td>$0.00</td><td>0.00</td><td>$30,100.00</td><td>1,098,650.00</td></tr>
+<tr><td>Reserva de Contingencia (10% sobre inversión inicial + 10% sobre anual 1)</td><td>$48,938.50</td><td>1,786,255.25</td><td>$19,807.00</td><td>722,955.50</td></tr>
+<tr class="resumen"><td><strong>TOTALES PROYECTO</strong></td><td><strong>$538,323.50</strong></td><td><strong>19,648,807.75</strong></td><td><strong>$218,477.00</strong></td><td><strong>7,974,410.50</strong></td></tr>
+</table>
+
+<p><strong>Análisis de Retorno de Inversión (ROI) Estimado:</strong></p>
+<ul>
+<li><strong>Inversión inicial total:</strong> $538,324 USD (equivalente a C$ 19,648,808)</li>
+<li><strong>Gasto operativo anual recurrente (año 2 en adelante):</strong> $218,477 USD (C$ 7,974,401)</li>
+<li><strong>Inversión por colaborador tecnológico habilitado:</strong> Aproximadamente $2,691 USD por cada uno de los ~200 usuarios finales directamente beneficiados.</li>
+<li><strong>Ahorro por productividad recuperada:</strong> Si cada colaborador recupera solo 15 minutos diarios de esperas innecesarias, y el costo promedio hora-hombre es de $4 USD, el ahorro anual es de 200 personas × 0.25 horas × 240 días × $4 = $48,000 USD/año.</li>
+<li><strong>Ahorro por reducción de downtime:</strong> Si se evitan solo 2 incidentes de caída de sucursal por año (8 horas cada uno, pérdida de $500/hora en ventas), el ahorro es $8,000 USD/año.</li>
+<li><strong>Ahorro por eficiencia en impresión:</strong> Reducción del 25% en consumo de papel y tóner, estimado en $6,000 USD/año.</li>
+<li><strong>Ahorro por eficiencia energética:</strong> Reemplazo de 60 PCs antiguos (150W promedio) por mini PCs modernos (35W) y laptops eficientes representa ahorro estimado de $3,500 USD/año en factura eléctrica.</li>
+<li><strong>Ahorro por prevención de incidentes de seguridad:</strong> Un solo incidente de ransomware evitado representa un ahorro potencial de $50,000-$150,000 USD en rescates, recuperación y reputación.</li>
+<li><strong>Payback period estimado:</strong> Considerando ahorros directos e indirectos conservadores, el retorno de la inversión se proyecta entre 18 y 24 meses. A partir del tercer año, la infraestructura genera valor neto positivo acumulado.</li>
+</ul>
+
+<!-- SECCION 16 -->
+<h2>16. Conclusiones y Propuesta de Aprobación</h2>
+<p>La presente propuesta de infraestructura tecnológica de sistemas para Casa Pellas S.A. constituye un plan integral, técnicamente robusto, financieramente justificado y estratégicamente alineado con la visión de crecimiento y modernización de la empresa. A lo largo de diecisiete secciones y múltiples anexos, se ha demostrado que la infraestructura tecnológica actual presenta riesgos operativos, de seguridad y de competitividad que deben ser abordados de manera prioritaria y sistemática.</p>
+
+<p>Los puntos clave que sintetizan el valor de esta propuesta son los siguientes:</p>
+
+<p><strong>Primero: Modernización tecnológica completa y estandarizada.</strong> Se propone el reemplazo sistemático y justificado del 85% de los equipos de cómputo de usuario final y del 100% de los servidores centrales y periféricos críticos, migrando hacia tecnología de última generación que cumple con estándares empresariales de rendimiento, seguridad integrada de fábrica, eficiencia energética y compatibilidad con sistemas operativos modernos. La estandarización reduce la complejidad administrativa, acelera el soporte técnico y maximiza el poder de negociación con proveedores por volumen.</p>
+
+<p><strong>Segundo: Conectividad empresarial sin fronteras ni interrupciones.</strong> La implementación de una red corporativa unificada, con fibra óptica dedicada de alta velocidad, redes inalámbricas WiFi 6/6E empresariales de cobertura total, y planes celulares corporativos 4G/5G con SD-WAN inteligente, garantiza que los colaboradores de Casa Pellas estén siempre conectados y productivos, ya sea en la sede central de Managua, en una estación de servicio rural del norte del país, visitando un cliente industrial en su planta, o supervisando una agencia de vehículos desde un café. La redundancia de conectividad elimina la paralización operativa por fallas de ISP.</p>
+
+<p><strong>Tercero: Seguridad informática construida desde el diseño, no como afterthought.</strong> La estrategia de defensa en profundidad propuesta abarca firewalls de próxima generación con sandboxing, cifrado de disco completo en todos los endpoints, segmentación de red por VLANs, autenticación multifactor, gestión centralizada de dispositivos móviles (MDM), y backups inmutables replicados en la nube. Esta postura de seguridad no solo protege contra amenazas actuales, sino que genera confianza ante clientes corporativos, auditores financieros y reguladores.</p>
+
+<p><strong>Cuarto: Eficiencia operativa y reducción de costos ocultos.</strong> La estandarización de equipos, la automatización de backups, la impresión segura con Pull Print, el mantenimiento preventivo calendarizado, y la energéticamente eficiente flota de mini PCs y laptops, reducirán los costos operativos recurrentes de tecnología a mediano plazo. Más importante aún, liberarán al equipo interno de TI de Casa Pellas de tareas reactivas de "apagar incendios", permitiéndoles enfocarse en proyectos estratégicos de digitalización que generan valor diferencial.</p>
+
+<p><strong>Quinto: Escalabilidad garantizada para el crecimiento orgánico e inorgánico.</strong> La arquitectura de red, servidores y dispositivos ha sido dimensionada no solo para las necesidades actuales, sino para absorber un crecimiento proyectado del 20% anual en usuarios, datos y ubicaciones. Agregar una nueva estación de servicio, una nueva agencia de vehículos o una nueva oficina regional no requerirá un rediseño costoso; bastará con replicar los "kits estándar de sucursal" preconfigurados y probados, reduciendo el tiempo de despliegue de semanas a días.</p>
+
+<p><strong>Sexto: Retorno de inversión medible y conservador.</strong> Aunque la inversión inicial de $538,324 USD representa un desembolso significativo, los beneficios tangibles —productividad recuperada, eliminación de downtime, eficiencia energética, reducción de consumibles de impresión, y prevención de incidentes de ciberseguridad— generan un retorno de inversión positivo estimado entre 18 y 24 meses. A partir del tercer año, la infraestructura opera con flujo de caja neto positivo respecto al escenario de mantener la infraestructura obsoleta.</p>
+
+<p><strong>Propuesta de Aprobación y Siguientes Pasos:</strong></p>
+<p>Se recomienda a la Dirección General y al Comité Estratégico de Casa Pellas S.A. aprobar la <strong>Fase 1: Infraestructura Central y Conectividad</strong> como prioridad inmediata e innegociable. Esta fase incluye la adquisición e instalación de servidores R750, NAS, UPS de sede, firewall perimetral, switch core, y los primeros 5 routers SD-WAN para sucursales piloto. Representa aproximadamente el 35% de la inversión inicial pero constituye la base sobre la cual se construyen absolutamente todas las demás mejoras.</p>
+
+<p>Las Fases 2, 3 y 4 (equipos de usuario, dispositivos móviles, impresoras, despliegue masivo nacional) pueden ejecutarse de manera secuencial conforme al flujo de caja disponible y a las prioridades operativas específicas de cada unidad de negocio. Se sugiere una aprobación global del proyecto con ejecución por fases trimestrales, revisando avances y ajustando alcance en reuniones de steering committee mensuales.</p>
+
+<p>La tecnología, correctamente planificada e implementada, deja de ser un centro de costos para convertirse en el habilitador invisible pero fundamental de cada venta, cada entrega puntual de lubricantes, cada diagnóstico de vehículo en taller, cada decisión gerencial basada en datos, y cada sonrisa de un cliente satisfecho. Casa Pellas merece una infraestructura a la altura de su legado y de su futuro. Esta propuesta es el plan para construirla.</p>
+
+<div class="firma">
+<p>Respetuosamente presentado para su consideración y aprobación,</p>
+<br><br>
+<div class="firma-line"></div>
+<p><strong>[Nombre del Responsable / Consultor Interno]</strong><br>
+Departamento de Tecnología / Dirección de Proyectos<br>
+Casa Pellas S.A.<br>
+Managua, Nicaragua, Mayo 2026</p>
+</div>
+
+<!-- SECCION 17 -->
+<h2>17. Anexos Técnicos</h2>
+
+<h3>Anexo A: Topología de Red Detallada y Direccionamiento IP Propuesto</h3>
+<div class="anexo-box">
+<p><strong>Esquema de direccionamiento IP (RFC 1918 — privado):</strong></p>
+<ul>
+<li><strong>10.0.0.0/16:</strong> Sede Central Managua (65,534 IPs disponibles)
+  <ul>
+    <li>10.0.10.0/24: VLAN 10 — Finanzas y Contabilidad</li>
+    <li>10.0.20.0/24: VLAN 20 — Operaciones y Logística</li>
+    <li>10.0.30.0/24: VLAN 30 — Recursos Humanos</li>
+    <li>10.0.40.0/24: VLAN 40 — Mercadeo y Ventas</li>
+    <li>10.0.50.0/24: VLAN 50 — Talleres y Servicio Técnico</li>
+    <li>10.0.90.0/24: VLAN 90 — IoT (impresoras, cámaras futuras, sensores)</li>
+    <li>10.0.100.0/24: VLAN 100 — Invitados (aislada, solo internet)</li>
+    <li>10.0.200.0/24: VLAN 200 — Management de red (switches, APs, iDRAC)</li>
+  </ul>
+</li>
+<li><strong>10.1.0.0/16:</strong> Oficinas Regionales
+  <ul>
+    <li>10.1.1.0/24: León</li>
+    <li>10.1.2.0/24: Chinandega</li>
+    <li>10.1.3.0/24: Masaya</li>
+    <li>10.1.4.0/24: Granada</li>
+    <li>10.1.5.0/24: Matagalpa</li>
+    <li>10.1.6.0/24: Estelí</li>
+  </ul>
+</li>
+<li><strong>10.2.0.0/16:</strong> Estaciones de Servicio (cada una recibe /28 o /29 según tamaño)
+  <ul>
+    <li>10.2.1.0/28: Estación Managua Norte</li>
+    <li>10.2.2.0/28: Estación Managua Sur</li>
+    <li>10.2.3.0/28: Estación León Centro</li>
+    <li>... (continúa secuencialmente)</li>
+  </ul>
+</li>
+<li><strong>10.3.0.0/16:</strong> Agencias de Vehículos</li>
+<li><strong>10.4.0.0/16:</strong> Puntos Express y Tiendas de Conveniencia</li>
+<li><strong>10.200.0.0/16:</strong> VPN de Usuarios Remotos (pool de 254 IPs simultáneas)</li>
+</ul>
+<p><strong>Nota:</strong> Este esquema permite agregar fácilmente nuevas regiones (10.5.0.0/16, 10.6.0.0/16) sin reconfigurar routing existente. El routing entre VLANs se realiza mediante el switch core (inter-VLAN routing) y entre sedes mediante OSPF sobre los túneles VPN.</p>
+</div>
+
+<h3>Anexo B: Matriz Comparativa de Equipos Evaluados</h3>
+<div class="anexo-box">
+<p>Antes de seleccionar los modelos finales propuestos, se evaluaron múltiples opciones de fabricantes líderes según criterios ponderados:</p>
+<table>
+<tr><th>Criterio</th><th>Peso</th><th>Dell Latitude</th><th>HP EliteBook</th><th>Lenovo ThinkPad</th></tr>
+<tr><td>Precio (TCO 3 años)</td><td>25%</td><td>9/10</td><td>8/10</td><td>8/10</td></tr>
+<tr><td>Disponibilidad de repuestos en CA</td><td>20%</td><td>9/10</td><td>9/10</td><td>7/10</td></tr>
+<tr><td>Seguridad integrada (TPM, vPro, Hello)</td><td>20%</td><td>9/10</td><td>9/10</td><td>9/10</td></tr>
+<tr><td>Programa de garantía extendida</td><td>15%</td><td>9/10</td><td>8/10</td><td>8/10</td></tr>
+<tr><td>Compatibilidad con MDM Intune</td><td>10%</td><td>10/10</td><td>9/10</td><td>9/10</td></tr>
+<tr><td>Sostenibilidad / EPEAT</td><td>10%</td><td>9/10</td><td>9/10</td><td>8/10</td></tr>
+<tr><td><strong>Puntaje Ponderado</strong></td><td>100%</td><td><strong>9.05</strong></td><td>8.55</td><td>8.10</td></tr>
+</table>
+<p>Resultado: Dell Latitude obtuvo la mayor puntuación ponderada y fue seleccionada como marca principal, con HP como alternativa secundaria para diversificación de riesgo de cadena de suministro.</p>
+</div>
+
+<h3>Anexo C: Plan de Capacitación para Usuarios Finales</h3>
+<div class="anexo-box">
+<p><strong>Módulo 1: Inducción Tecnológica (1 hora — todos los usuarios)</strong></p>
+<ul>
+<li>Encendido y apagado correcto de laptop/mini PC.</li>
+<li>Uso de Windows Hello (huella dactilar / reconocimiento facial) en lugar de contraseñas.</li>
+<li>Conexión al WiFi corporativo (CasaPellas_Corp) vs. WiFi invitados.</li>
+<li>Cómo bloquear la pantalla al alejarse (Windows + L).</li>
+<li>Cómo reportar una falla: portal de tickets, correo a helpdesk, o llamada.</li>
+</ul>
+<p><strong>Módulo 2: Productividad y Colaboración (2 horas — administrativos y gerentes)</strong></p>
+<ul>
+<li>Uso de Microsoft Teams para chat, videollamadas y compartición de archivos.</li>
+<li>OneDrive: sincronización de archivos, recuperación de versiones anteriores, compartir con enlaces seguros.</li>
+<li>Outlook: organización de correo con reglas, calendario compartido, programación de salas de reunión.</li>
+</ul>
+<p><strong>Módulo 3: Seguridad Informática (1 hora — todos los usuarios)</strong></p>
+<ul>
+<li>Identificación de correos de phishing: enlaces sospechosos, remitentes falsos, archivos adjuntos inesperados.</li>
+<li>Política de no conectar USB personales a equipos corporativos.</li>
+<li>Qué hacer si extravías tu laptop o celular corporativo: reporte inmediato al 555-XXXX.</li>
+<li>Uso de VPN cuando trabajas desde casa o viajes.</li>
+</ul>
+<p><strong>Módulo 4: Impresión Segura y Gestión Documental (30 min — usuarios de impresoras)</strong></p>
+<ul>
+<li>Cómo enviar un documento a la cola de impresión segura.</li>
+<li>Cómo liberar el documento en la impresora más cercana con tu tarjeta o PIN.</li>
+<li>Cómo escanear directamente a tu correo electrónico o a una carpeta de SharePoint.</li>
+</ul>
+<p><strong>Módulo 5: Dispositivos Móviles (30 min — usuarios con celular/tablet corporativo)</strong></p>
+<ul>
+<li>Configuración inicial: el equipo ya viene configurado, no borrar perfiles corporativos.</li>
+<li>Uso del contenedor de trabajo: aplicaciones corporativas en una "carpeta separada".</li>
+<li>Cómo tomar fotos de evidencia de servicio y subirlas automáticamente a SharePoint.</li>
+<li>Restricciones: no hacer jailbreak, no instalar apps de terceros no aprobadas.</li>
+</ul>
+</div>
+
+<h3>Anexo D: Política de Uso Aceptable de Dispositivos Corporativos (Resumen)</h3>
+<div class="anexo-box">
+<p>Todo colaborador que reciba un dispositivo corporativo (laptop, tablet, smartphone) debe firmar la Política de Uso Aceptable (PUA) antes de la entrega. Los puntos fundamentales son:</p>
+<ol>
+<li><strong>Propiedad:</strong> El equipo es propiedad de Casa Pellas S.A. y es asignado en comodato para fines laborales. El colaborador no puede prestarlo, venderlo, alterar su configuración hardware, ni instalar sistemas operativos no autorizados.</li>
+<li><strong>Uso exclusivo laboral:</strong> Los dispositivos están destinados prioritariamente a funciones de Casa Pellas. Se permite uso personal moderado (navegación web, música durante trabajo) siempre que no interfiera con productividad ni consuma ancho de banda excesivo.</li>
+<li><strong>Seguridad:</strong> El colaborador es responsable de mantener el equipo bajo llave cuando no lo usa, de no dejarlo visible en vehículos, y de reportar robos o extravíos en las primeras 2 horas. El incumplimiento por negligencia grave puede generar responsabilidad compartida en el reemplazo.</li>
+<li><strong>Devolución:</strong> Al término de la relación laboral, cambio de departamento o upgrade de equipo, el colaborador debe devolver el equipo en estado físico razonable (desgaste normal aceptable, daños por negligencia no). Se realizará inventario de accesorios (cargador, cable, funda).</li>
+<li><strong>Monitoreo:</strong> Casa Pellas monitorea de forma automatizada el uso de recursos tecnológicos (tráfico de red, instalación de aplicaciones, ubicación aproximada de dispositivos móviles) únicamente para fines de seguridad, cumplimiento y productividad, respetando la privacidad personal en horas no laborales según la legislación nicaragüense.</li>
+</ol>
+</div>
+
+<h3>Anexo E: Especificaciones de Cableado y Certificación</h3>
+<div class="anexo-box">
+<p><strong>Normas aplicables:</strong></p>
+<ul>
+<li>TIA-568-D.2 (Commercial Building Telecommunications Cabling Standard)</li>
+<li>ISO/IEC 11801-1:2017 (Generic cabling for customer premises)</li>
+<li>NEC (National Electrical Code) Article 800 para instalaciones de bajo voltaje</li>
+</ul>
+<p><strong>Especificaciones mínimas del cable UTP CAT6A:</strong></p>
+<ul>
+<li>Conductor: Cobre desnudo sólido 23 AWG</li>
+<li>Aislamiento: Polietileno de alta densidad (HDPE)</li>
+<li>Pantalla: Foil individual por par (F/FTP) o sin pantalla (U/UTP) según entorno EMI</li>
+<li>Cubierta exterior: PVC retardante a la llama (LSZH opcional en áreas confinadas)</li>
+<li>Diámetro exterior: ~7.5 mm</li>
+<li>Velocidad soportada: 10 Gbps hasta 100 metros</li>
+</ul>
+<p><strong>Pruebas de certificación por punto:</strong></p>
+<ul>
+<li>Wire Map: verificación de secuencia de pines T568A o T568B</li>
+<li>Longitud: < 90 metros (permanente link) o < 100 metros (channel)</li>
+<li>Atenuación (Insertion Loss): < 20.9 dB @ 500 MHz para 100m</li>
+<li>NEXT (Near End Crosstalk): > 32.9 dB @ 500 MHz</li>
+<li>PS NEXT (Power Sum NEXT): > 30.9 dB @ 500 MHz</li>
+<li>ACR-F (Attenuation to Crosstalk Ratio Far-end): > 17.9 dB</li>
+<li>Retardo de propagación: < 534 ns para 100m</li>
+<li>Delay Skew: < 45 ns entre pares</li>
+<li>Impedancia: 100 Ohms ± 15%</li>
+</ul>
+<p>El proveedor de obra debe entregar un reporte electrónico en formato .flw (Fluke) o .pdf con los resultados de cada uno de los ~400 puntos de red de sede central y los puntos de cada sucursal.</p>
+</div>
+
+</body>
+</html>
